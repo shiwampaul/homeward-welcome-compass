@@ -34,26 +34,29 @@ export function ServiceGrid({
       <h2 id="services-heading" className="text-xl font-semibold">
         What do you need today?
       </h2>
-      <ul className="grid grid-cols-2 gap-3 md:grid-cols-3 lg:grid-cols-4">
-        {tiles.map((tile, i) => (
+      <ul className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+        {tiles.map((tile) => (
           <li key={tile.to}>
             <Link
               to={tile.to}
-              className="group relative flex h-40 flex-col justify-end overflow-hidden rounded-2xl bg-foreground p-4 text-primary-foreground md:h-48"
+              className="group grid grid-cols-[auto_minmax(0,1fr)_auto] items-center gap-3 rounded-2xl border bg-card p-3 shadow-xs transition duration-200 hover:-translate-y-0.5 hover:border-primary hover:shadow-md focus-visible:outline-hidden focus-visible:ring-3 focus-visible:ring-ring active:translate-y-0"
             >
               <img
                 src={tile.image}
                 alt=""
-                loading={i < 4 ? "eager" : "lazy"}
-                className="absolute inset-0 size-full object-cover opacity-60 transition-transform duration-500 group-hover:scale-105"
+                width={56}
+                height={56}
+                loading="lazy"
+                className="size-14 shrink-0 rounded-xl object-cover transition-transform duration-300 group-hover:scale-105"
               />
-              <span className="absolute inset-0 bg-linear-to-t from-foreground/90 via-foreground/30 to-transparent" />
-              <ArrowUpRight className="absolute top-4 right-4 size-5 text-accent" aria-hidden="true" />
-              <span className="relative flex flex-col gap-0.5">
-                <span className="font-display text-lg font-semibold leading-tight text-balance">
+              <span className="flex min-w-0 flex-col">
+                <span className="truncate font-display text-base font-semibold leading-tight">
                   {tile.title}
                 </span>
-                <span className="text-sm text-primary-foreground/80">{tile.detail}</span>
+                <span className="truncate text-sm text-muted-foreground">{tile.detail}</span>
+              </span>
+              <span className="flex size-8 shrink-0 items-center justify-center rounded-full bg-secondary text-secondary-foreground transition-colors group-hover:bg-primary group-hover:text-primary-foreground">
+                <ArrowUpRight className="size-4 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" aria-hidden="true" />
               </span>
             </Link>
           </li>

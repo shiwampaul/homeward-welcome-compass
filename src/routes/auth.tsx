@@ -1,5 +1,6 @@
 import { Link, createFileRoute, useNavigate } from "@tanstack/react-router";
-import { useEffect, useState, type FormEvent } from "react";
+import { Eye, EyeOff } from "lucide-react";
+import { useEffect, useState, type FormEvent, type ReactNode } from "react";
 import { toast } from "sonner";
 import { GoogleButton } from "@/components/google-button";
 import { Logo } from "@/components/logo";
@@ -8,6 +9,7 @@ import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
 import { supabase } from "@/integrations/supabase/client";
 import { pageMeta } from "@/lib/seo";
+import { cn } from "@/lib/utils";
 
 type Mode = "signin" | "signup" | "forgot";
 
@@ -29,7 +31,7 @@ const COPY: Record<Mode, { title: string; lead: string; submit: string }> = {
   signin: { title: "Welcome back", lead: "Sign in to pick up where you left off.", submit: "Sign in" },
   signup: {
     title: "Create your account",
-    lead: "Used Homeward before? Use the same email address and your profile and saved places will be waiting.",
+    lead: "It takes a minute. Then we'll tailor Homeward to you.",
     submit: "Create account",
   },
   forgot: {
@@ -39,12 +41,69 @@ const COPY: Record<Mode, { title: string; lead: string; submit: string }> = {
   },
 };
 
+const tabClass = (active: boolean) =>
+  cn(
+    "flex h-10 items-center justify-center rounded-full text-sm font-medium transition-colors",
+    active ? "bg-card text-foreground shadow-sm" : "text-muted-foreground hover:text-foreground",
+  );
+
+function PasswordField({
+  id,
+  label,
+  value,
+  onChange,
+  autoComplete,
+  hint,
+  aside,
+}: {
+  id: string;
+  label: string;
+  value: string;
+  onChange: (v: string) => void;
+  autoComplete: string;
+  hint?: string;
+  aside?: ReactNode;
+}) {
+  const [shown, setShown] = useState(false);
+  return (
+    <div className="flex flex-col gap-1.5">
+      <div className="flex items-center justify-between gap-2">
+        <Label htmlFor={id}>{label}</Label>
+        {aside}
+      </div>
+      <div className="relative">
+        <Input
+          id={id}
+          type={shown ? "text" : "password"}
+          autoComplete={autoComplete}
+          required
+          minLength={8}
+          className="h-11 rounded-xl bg-card pr-11"
+          value={value}
+          onChange={(e) => onChange(e.target.value)}
+        />
+        <button
+          type="button"
+          aria-label={shown ? `Hide ${label.toLowerCase()}` : `Show ${label.toLowerCase()}`}
+          aria-pressed={shown}
+          onClick={() => setShown((s) => !s)}
+          className="absolute inset-y-0 right-0 flex w-11 cursor-pointer items-center justify-center rounded-r-xl text-muted-foreground transition-colors hover:text-foreground"
+        >
+          {shown ? <EyeOff className="size-4" aria-hidden="true" /> : <Eye className="size-4" aria-hidden="true" />}
+        </button>
+      </div>
+      {hint !== undefined && <p className="text-xs text-muted-foreground">{hint}</p>}
+    </div>
+  );
+}
+
 function AuthPage() {
   const search = Route.useSearch();
   const mode: Mode = search.mode ?? "signin";
   const navigate = useNavigate();
   const [email, setEmail] = useState("");
   const [password, setPassword] = useState("");
+  const [confirm, setConfirm] = useState("");
   const [busy, setBusy] = useState(false);
   const [notice, setNotice] = useState<string | null>(null);
   const copy = COPY[mode];
@@ -62,6 +121,10 @@ function AuthPage() {
 
   async function onSubmit(e: FormEvent) {
     e.preventDefault();
+    if (mode === "signup" && password !== confirm) {
+      toast.error("The two passwords don't match. Please type them again.");
+      return;
+    }
     setBusy(true);
     setNotice(null);
     try {
@@ -104,94 +167,129 @@ function AuthPage() {
   }
 
   return (
-    <main className="flex min-h-svh items-center justify-center p-6">
-      <div className="flex w-full max-w-sm flex-col gap-6">
-        <Link to="/" aria-label="Homeward home">
-          <Logo />
+    <main className="grid min-h-svh lg:grid-cols-[minmax(0,5fr)_minmax(0,6fr)]">
+      <section className="relative isolate flex h-44 flex-col justify-between overflow-hidden bg-foreground p-5 text-primary-foreground sm:h-56 lg:h-auto lg:p-10">
+        <img
+          src="/images/auth-scene.jpg"
+          alt=""
+          fetchPriority="high"
+          width={900}
+          height={1200}
+          className="absolute inset-0 -z-20 size-full object-cover"
+        />
+        <span className="absolute inset-0 -z-10 bg-linear-to-t from-foreground/85 via-foreground/20 to-foreground/30" />
+        <Link to="/" aria-label="Homeward home" className="w-fit">
+          <Logo inverted />
         </Link>
-        <div className="flex flex-col gap-2">
-          <h1 className="text-2xl font-semibold">{copy.title}</h1>
-          <p className="leading-relaxed text-muted-foreground">{copy.lead}</p>
+        <div className="flex max-w-md flex-col gap-3">
+          <p className="font-display text-2xl font-semibold leading-tight text-balance lg:text-5xl">
+            A new country, with people who've been there.
+          </p>
+          <p className="hidden text-lg leading-relaxed text-primary-foreground/80 text-pretty lg:block">
+            Housing, community and everyday essentials, tailored to where you're from and what you
+            need.
+          </p>
         </div>
+      </section>
 
-        {mode !== "forgot" && (
-          <>
-            <GoogleButton
-              onSignedIn={() => {
-                void navigate({ to: "/dashboard" });
-              }}
-            />
-            <div className="flex items-center gap-3 text-sm text-muted-foreground">
-              <span className="h-px flex-1 bg-border" />
-              or
-              <span className="h-px flex-1 bg-border" />
-            </div>
-          </>
-        )}
-
-        <form onSubmit={onSubmit} className="flex flex-col gap-4">
-          <div className="flex flex-col gap-2">
-            <Label htmlFor="email">Email address</Label>
-            <Input
-              id="email"
-              type="email"
-              autoComplete="email"
-              required
-              className="h-11"
-              value={email}
-              onChange={(e) => setEmail(e.target.value)}
-            />
+      <section className="flex items-center justify-center p-5 py-8 lg:p-10">
+        <div className="flex w-full max-w-md flex-col gap-5">
+          <div className="flex flex-col gap-1.5">
+            <h1 className="text-3xl font-semibold">{copy.title}</h1>
+            <p className="leading-relaxed text-muted-foreground">{copy.lead}</p>
           </div>
+
           {mode !== "forgot" && (
-            <div className="flex flex-col gap-2">
-              <div className="flex items-center justify-between gap-2">
-                <Label htmlFor="password">Password</Label>
-                {mode === "signin" && (
-                  <Link to="/auth" search={{ mode: "forgot" }} className="text-sm text-primary underline-offset-4 hover:underline">
-                    Forgot password?
-                  </Link>
-                )}
+            <>
+              <nav aria-label="Sign in or sign up" className="grid grid-cols-2 gap-1 rounded-full bg-foreground/10 p-1">
+                <Link to="/auth" replace aria-current={mode === "signin" ? "page" : undefined} className={tabClass(mode === "signin")}>
+                  Sign in
+                </Link>
+                <Link
+                  to="/auth"
+                  search={{ mode: "signup" }}
+                  replace
+                  aria-current={mode === "signup" ? "page" : undefined}
+                  className={tabClass(mode === "signup")}
+                >
+                  Sign up
+                </Link>
+              </nav>
+              <GoogleButton
+                onSignedIn={() => {
+                  void navigate({ to: "/dashboard" });
+                }}
+              />
+              <div className="flex items-center gap-3 text-xs uppercase tracking-wider text-muted-foreground">
+                <span className="h-px flex-1 bg-border" />
+                or
+                <span className="h-px flex-1 bg-border" />
               </div>
+            </>
+          )}
+
+          <form onSubmit={onSubmit} className="flex flex-col gap-4">
+            <div className="flex flex-col gap-1.5">
+              <Label htmlFor="email">Email</Label>
               <Input
-                id="password"
-                type="password"
-                autoComplete={mode === "signup" ? "new-password" : "current-password"}
+                id="email"
+                type="email"
+                autoComplete="email"
+                placeholder="you@example.com"
                 required
-                minLength={8}
-                className="h-11"
-                value={password}
-                onChange={(e) => setPassword(e.target.value)}
+                className="h-11 rounded-xl bg-card"
+                value={email}
+                onChange={(e) => setEmail(e.target.value)}
               />
             </div>
-          )}
-          <Button type="submit" disabled={busy} className="h-12 text-base">
-            {copy.submit}
-          </Button>
-          {notice !== null && (
-            <p role="status" className="rounded-lg bg-muted p-3 text-sm leading-relaxed">
-              {notice}
+            {mode !== "forgot" && (
+              <PasswordField
+                id="password"
+                label="Password"
+                value={password}
+                onChange={setPassword}
+                autoComplete={mode === "signup" ? "new-password" : "current-password"}
+                {...(mode === "signup" ? { hint: "At least 8 characters." } : {})}
+                {...(mode === "signin"
+                  ? {
+                      aside: (
+                        <Link to="/auth" search={{ mode: "forgot" }} className="text-sm text-primary underline-offset-4 hover:underline">
+                          Forgot password?
+                        </Link>
+                      ),
+                    }
+                  : {})}
+              />
+            )}
+            {mode === "signup" && (
+              <PasswordField
+                id="confirm-password"
+                label="Confirm password"
+                value={confirm}
+                onChange={setConfirm}
+                autoComplete="new-password"
+              />
+            )}
+            <Button type="submit" disabled={busy} className="h-12 rounded-xl text-base">
+              {copy.submit}
+            </Button>
+            {notice !== null && (
+              <p role="status" className="rounded-xl bg-card p-3 text-sm leading-relaxed">
+                {notice}
+              </p>
+            )}
+          </form>
+
+          {mode === "forgot" && (
+            <p className="text-sm text-muted-foreground">
+              Remembered it?{" "}
+              <Link to="/auth" className="font-medium text-primary underline-offset-4 hover:underline">
+                Back to sign in
+              </Link>
             </p>
           )}
-        </form>
-
-        <p className="text-sm text-muted-foreground">
-          {mode === "signin" ? (
-            <>
-              New to Homeward?{" "}
-              <Link to="/auth" search={{ mode: "signup" }} className="font-medium text-primary underline-offset-4 hover:underline">
-                Create an account
-              </Link>
-            </>
-          ) : (
-            <>
-              Already have an account?{" "}
-              <Link to="/auth" className="font-medium text-primary underline-offset-4 hover:underline">
-                Sign in
-              </Link>
-            </>
-          )}
-        </p>
-      </div>
+        </div>
+      </section>
     </main>
   );
 }

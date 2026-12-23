@@ -43,8 +43,6 @@ export const Route = createFileRoute("/")({
 
 const primaryLink =
   "inline-flex h-12 items-center justify-center rounded-lg bg-accent px-6 text-base font-medium text-accent-foreground transition-colors hover:bg-accent/90";
-const outlineLink =
-  "inline-flex h-12 items-center justify-center rounded-lg border border-primary-foreground/40 px-6 text-base font-medium text-primary-foreground transition-colors hover:bg-primary-foreground/10";
 
 function WelcomePage() {
   const navigate = useNavigate();
@@ -91,16 +89,13 @@ function WelcomePage() {
                 plus translation, currency, a visa tracker and the rules of your new home.
               </p>
               <div className="flex flex-wrap gap-3">
-                <Link to="/auth" search={{ mode: "signup" }} className={primaryLink}>
-                  Create account
-                </Link>
-                <Link to="/auth" className={outlineLink}>
+                <Link to="/auth" className={primaryLink}>
                   Sign in
                 </Link>
               </div>
               <p className="text-sm text-primary-foreground/70">
-                Used Homeward before? Create your account with the same email address and your
-                profile and saved places will be waiting.
+                Used Homeward before? Sign up with the same email address and your profile and
+                saved places will be waiting.
               </p>
             </div>
             <div className="grid grid-cols-2 gap-3">
@@ -195,9 +190,6 @@ function WelcomePage() {
             </p>
             <div className="flex flex-wrap gap-3">
               <InstallButton className="h-12 px-6 text-base" />
-              <Link to="/auth" search={{ mode: "signup" }} className={outlineLink}>
-                Create account
-              </Link>
             </div>
           </div>
         </section>
