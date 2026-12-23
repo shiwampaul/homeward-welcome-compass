@@ -1,0 +1,27 @@
+{
+  "version": "7",
+  "dialect": "postgresql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "7",
+      "when": 1798002677174,
+      "tag": "0000_homeward_initial_schema",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "7",
+      "when": 1798002699685,
+      "tag": "0001_roles_listings_country_info",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "7",
+      "when": 1798002718185,
+      "tag": "0002_listing_photos_access",
+      "breakpoints": true
+    }
+  ]
+}

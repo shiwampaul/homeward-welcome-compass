@@ -10,33 +10,280 @@
 
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
+import { Route as AuthenticatedRouteRouteImport } from './routes/_authenticated/route'
+import { Route as AuthRouteImport } from './routes/auth'
+import { Route as ResetPasswordRouteImport } from './routes/reset-password'
+import { Route as AuthenticatedMainRouteImport } from './routes/_authenticated/_main'
+import { Route as AuthenticatedOnboardingRouteImport } from './routes/_authenticated/onboarding'
+import { Route as AuthenticatedMainAdminRouteImport } from './routes/_authenticated/_main/admin'
+import { Route as AuthenticatedMainBenefitsRouteImport } from './routes/_authenticated/_main/benefits'
+import { Route as AuthenticatedMainClubsRouteImport } from './routes/_authenticated/_main/clubs'
+import { Route as AuthenticatedMainCurrencyRouteImport } from './routes/_authenticated/_main/currency'
+import { Route as AuthenticatedMainDashboardRouteImport } from './routes/_authenticated/_main/dashboard'
+import { Route as AuthenticatedMainLearnRouteImport } from './routes/_authenticated/_main/learn'
+import { Route as AuthenticatedMainProfileRouteImport } from './routes/_authenticated/_main/profile'
+import { Route as AuthenticatedMainRestaurantsRouteImport } from './routes/_authenticated/_main/restaurants'
+import { Route as AuthenticatedMainRoomsRouteImport } from './routes/_authenticated/_main/rooms'
+import { Route as AuthenticatedMainRulesRouteImport } from './routes/_authenticated/_main/rules'
+import { Route as AuthenticatedMainTranslatorRouteImport } from './routes/_authenticated/_main/translator'
+import { Route as AuthenticatedMainListingsIdRouteImport } from './routes/_authenticated/_main/listings.$id'
+import { Route as AuthenticatedMainProviderIndexRouteImport } from './routes/_authenticated/_main/provider.index'
+import { Route as AuthenticatedMainProviderIdRouteImport } from './routes/_authenticated/_main/provider.$id'
+import { Route as AuthenticatedMainProviderNewRouteImport } from './routes/_authenticated/_main/provider.new'
 
 const IndexRoute = IndexRouteImport.update({
   id: '/',
   path: '/',
   getParentRoute: () => rootRouteImport,
 } as any)
+const AuthenticatedRouteRoute = AuthenticatedRouteRouteImport.update({
+  id: '/_authenticated',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AuthRoute = AuthRouteImport.update({
+  id: '/auth',
+  path: '/auth',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ResetPasswordRoute = ResetPasswordRouteImport.update({
+  id: '/reset-password',
+  path: '/reset-password',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AuthenticatedMainRoute = AuthenticatedMainRouteImport.update({
+  id: '/_main',
+  getParentRoute: () => AuthenticatedRouteRoute,
+} as any)
+const AuthenticatedOnboardingRoute = AuthenticatedOnboardingRouteImport.update({
+  id: '/onboarding',
+  path: '/onboarding',
+  getParentRoute: () => AuthenticatedRouteRoute,
+} as any)
+const AuthenticatedMainAdminRoute = AuthenticatedMainAdminRouteImport.update({
+  id: '/admin',
+  path: '/admin',
+  getParentRoute: () => AuthenticatedMainRoute,
+} as any)
+const AuthenticatedMainBenefitsRoute =
+  AuthenticatedMainBenefitsRouteImport.update({
+    id: '/benefits',
+    path: '/benefits',
+    getParentRoute: () => AuthenticatedMainRoute,
+  } as any)
+const AuthenticatedMainClubsRoute = AuthenticatedMainClubsRouteImport.update({
+  id: '/clubs',
+  path: '/clubs',
+  getParentRoute: () => AuthenticatedMainRoute,
+} as any)
+const AuthenticatedMainCurrencyRoute =
+  AuthenticatedMainCurrencyRouteImport.update({
+    id: '/currency',
+    path: '/currency',
+    getParentRoute: () => AuthenticatedMainRoute,
+  } as any)
+const AuthenticatedMainDashboardRoute =
+  AuthenticatedMainDashboardRouteImport.update({
+    id: '/dashboard',
+    path: '/dashboard',
+    getParentRoute: () => AuthenticatedMainRoute,
+  } as any)
+const AuthenticatedMainLearnRoute = AuthenticatedMainLearnRouteImport.update({
+  id: '/learn',
+  path: '/learn',
+  getParentRoute: () => AuthenticatedMainRoute,
+} as any)
+const AuthenticatedMainProfileRoute =
+  AuthenticatedMainProfileRouteImport.update({
+    id: '/profile',
+    path: '/profile',
+    getParentRoute: () => AuthenticatedMainRoute,
+  } as any)
+const AuthenticatedMainRestaurantsRoute =
+  AuthenticatedMainRestaurantsRouteImport.update({
+    id: '/restaurants',
+    path: '/restaurants',
+    getParentRoute: () => AuthenticatedMainRoute,
+  } as any)
+const AuthenticatedMainRoomsRoute = AuthenticatedMainRoomsRouteImport.update({
+  id: '/rooms',
+  path: '/rooms',
+  getParentRoute: () => AuthenticatedMainRoute,
+} as any)
+const AuthenticatedMainRulesRoute = AuthenticatedMainRulesRouteImport.update({
+  id: '/rules',
+  path: '/rules',
+  getParentRoute: () => AuthenticatedMainRoute,
+} as any)
+const AuthenticatedMainTranslatorRoute =
+  AuthenticatedMainTranslatorRouteImport.update({
+    id: '/translator',
+    path: '/translator',
+    getParentRoute: () => AuthenticatedMainRoute,
+  } as any)
+const AuthenticatedMainListingsIdRoute =
+  AuthenticatedMainListingsIdRouteImport.update({
+    id: '/listings/$id',
+    path: '/listings/$id',
+    getParentRoute: () => AuthenticatedMainRoute,
+  } as any)
+const AuthenticatedMainProviderIndexRoute =
+  AuthenticatedMainProviderIndexRouteImport.update({
+    id: '/provider/',
+    path: '/provider/',
+    getParentRoute: () => AuthenticatedMainRoute,
+  } as any)
+const AuthenticatedMainProviderIdRoute =
+  AuthenticatedMainProviderIdRouteImport.update({
+    id: '/provider/$id',
+    path: '/provider/$id',
+    getParentRoute: () => AuthenticatedMainRoute,
+  } as any)
+const AuthenticatedMainProviderNewRoute =
+  AuthenticatedMainProviderNewRouteImport.update({
+    id: '/provider/new',
+    path: '/provider/new',
+    getParentRoute: () => AuthenticatedMainRoute,
+  } as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
+  '/auth': typeof AuthRoute
+  '/reset-password': typeof ResetPasswordRoute
+  '/onboarding': typeof AuthenticatedOnboardingRoute
+  '/admin': typeof AuthenticatedMainAdminRoute
+  '/benefits': typeof AuthenticatedMainBenefitsRoute
+  '/clubs': typeof AuthenticatedMainClubsRoute
+  '/currency': typeof AuthenticatedMainCurrencyRoute
+  '/dashboard': typeof AuthenticatedMainDashboardRoute
+  '/learn': typeof AuthenticatedMainLearnRoute
+  '/profile': typeof AuthenticatedMainProfileRoute
+  '/restaurants': typeof AuthenticatedMainRestaurantsRoute
+  '/rooms': typeof AuthenticatedMainRoomsRoute
+  '/rules': typeof AuthenticatedMainRulesRoute
+  '/translator': typeof AuthenticatedMainTranslatorRoute
+  '/listings/$id': typeof AuthenticatedMainListingsIdRoute
+  '/provider/$id': typeof AuthenticatedMainProviderIdRoute
+  '/provider/new': typeof AuthenticatedMainProviderNewRoute
+  '/provider/': typeof AuthenticatedMainProviderIndexRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
+  '/auth': typeof AuthRoute
+  '/reset-password': typeof ResetPasswordRoute
+  '/onboarding': typeof AuthenticatedOnboardingRoute
+  '/admin': typeof AuthenticatedMainAdminRoute
+  '/benefits': typeof AuthenticatedMainBenefitsRoute
+  '/clubs': typeof AuthenticatedMainClubsRoute
+  '/currency': typeof AuthenticatedMainCurrencyRoute
+  '/dashboard': typeof AuthenticatedMainDashboardRoute
+  '/learn': typeof AuthenticatedMainLearnRoute
+  '/profile': typeof AuthenticatedMainProfileRoute
+  '/restaurants': typeof AuthenticatedMainRestaurantsRoute
+  '/rooms': typeof AuthenticatedMainRoomsRoute
+  '/rules': typeof AuthenticatedMainRulesRoute
+  '/translator': typeof AuthenticatedMainTranslatorRoute
+  '/listings/$id': typeof AuthenticatedMainListingsIdRoute
+  '/provider/$id': typeof AuthenticatedMainProviderIdRoute
+  '/provider/new': typeof AuthenticatedMainProviderNewRoute
+  '/provider': typeof AuthenticatedMainProviderIndexRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
+  '/_authenticated': typeof AuthenticatedRouteRouteWithChildren
+  '/auth': typeof AuthRoute
+  '/reset-password': typeof ResetPasswordRoute
+  '/_authenticated/_main': typeof AuthenticatedMainRouteWithChildren
+  '/_authenticated/onboarding': typeof AuthenticatedOnboardingRoute
+  '/_authenticated/_main/admin': typeof AuthenticatedMainAdminRoute
+  '/_authenticated/_main/benefits': typeof AuthenticatedMainBenefitsRoute
+  '/_authenticated/_main/clubs': typeof AuthenticatedMainClubsRoute
+  '/_authenticated/_main/currency': typeof AuthenticatedMainCurrencyRoute
+  '/_authenticated/_main/dashboard': typeof AuthenticatedMainDashboardRoute
+  '/_authenticated/_main/learn': typeof AuthenticatedMainLearnRoute
+  '/_authenticated/_main/profile': typeof AuthenticatedMainProfileRoute
+  '/_authenticated/_main/restaurants': typeof AuthenticatedMainRestaurantsRoute
+  '/_authenticated/_main/rooms': typeof AuthenticatedMainRoomsRoute
+  '/_authenticated/_main/rules': typeof AuthenticatedMainRulesRoute
+  '/_authenticated/_main/translator': typeof AuthenticatedMainTranslatorRoute
+  '/_authenticated/_main/listings/$id': typeof AuthenticatedMainListingsIdRoute
+  '/_authenticated/_main/provider/$id': typeof AuthenticatedMainProviderIdRoute
+  '/_authenticated/_main/provider/new': typeof AuthenticatedMainProviderNewRoute
+  '/_authenticated/_main/provider/': typeof AuthenticatedMainProviderIndexRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
-  fullPaths: '/'
+  fullPaths:
+    | '/'
+    | '/auth'
+    | '/reset-password'
+    | '/onboarding'
+    | '/admin'
+    | '/benefits'
+    | '/clubs'
+    | '/currency'
+    | '/dashboard'
+    | '/learn'
+    | '/profile'
+    | '/restaurants'
+    | '/rooms'
+    | '/rules'
+    | '/translator'
+    | '/listings/$id'
+    | '/provider/$id'
+    | '/provider/new'
+    | '/provider/'
   fileRoutesByTo: FileRoutesByTo
-  to: '/'
-  id: '__root__' | '/'
+  to:
+    | '/'
+    | '/auth'
+    | '/reset-password'
+    | '/onboarding'
+    | '/admin'
+    | '/benefits'
+    | '/clubs'
+    | '/currency'
+    | '/dashboard'
+    | '/learn'
+    | '/profile'
+    | '/restaurants'
+    | '/rooms'
+    | '/rules'
+    | '/translator'
+    | '/listings/$id'
+    | '/provider/$id'
+    | '/provider/new'
+    | '/provider'
+  id:
+    | '__root__'
+    | '/'
+    | '/_authenticated'
+    | '/auth'
+    | '/reset-password'
+    | '/_authenticated/_main'
+    | '/_authenticated/onboarding'
+    | '/_authenticated/_main/admin'
+    | '/_authenticated/_main/benefits'
+    | '/_authenticated/_main/clubs'
+    | '/_authenticated/_main/currency'
+    | '/_authenticated/_main/dashboard'
+    | '/_authenticated/_main/learn'
+    | '/_authenticated/_main/profile'
+    | '/_authenticated/_main/restaurants'
+    | '/_authenticated/_main/rooms'
+    | '/_authenticated/_main/rules'
+    | '/_authenticated/_main/translator'
+    | '/_authenticated/_main/listings/$id'
+    | '/_authenticated/_main/provider/$id'
+    | '/_authenticated/_main/provider/new'
+    | '/_authenticated/_main/provider/'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
+  AuthenticatedRouteRoute: typeof AuthenticatedRouteRouteWithChildren
+  AuthRoute: typeof AuthRoute
+  ResetPasswordRoute: typeof ResetPasswordRoute
 }
 
 declare module '@tanstack/react-router' {
@@ -48,11 +295,206 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof IndexRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/_authenticated': {
+      id: '/_authenticated'
+      path: ''
+      fullPath: '/'
+      preLoaderRoute: typeof AuthenticatedRouteRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/auth': {
+      id: '/auth'
+      path: '/auth'
+      fullPath: '/auth'
+      preLoaderRoute: typeof AuthRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/reset-password': {
+      id: '/reset-password'
+      path: '/reset-password'
+      fullPath: '/reset-password'
+      preLoaderRoute: typeof ResetPasswordRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/_authenticated/_main': {
+      id: '/_authenticated/_main'
+      path: ''
+      fullPath: '/'
+      preLoaderRoute: typeof AuthenticatedMainRouteImport
+      parentRoute: typeof AuthenticatedRouteRoute
+    }
+    '/_authenticated/onboarding': {
+      id: '/_authenticated/onboarding'
+      path: '/onboarding'
+      fullPath: '/onboarding'
+      preLoaderRoute: typeof AuthenticatedOnboardingRouteImport
+      parentRoute: typeof AuthenticatedRouteRoute
+    }
+    '/_authenticated/_main/admin': {
+      id: '/_authenticated/_main/admin'
+      path: '/admin'
+      fullPath: '/admin'
+      preLoaderRoute: typeof AuthenticatedMainAdminRouteImport
+      parentRoute: typeof AuthenticatedMainRoute
+    }
+    '/_authenticated/_main/benefits': {
+      id: '/_authenticated/_main/benefits'
+      path: '/benefits'
+      fullPath: '/benefits'
+      preLoaderRoute: typeof AuthenticatedMainBenefitsRouteImport
+      parentRoute: typeof AuthenticatedMainRoute
+    }
+    '/_authenticated/_main/clubs': {
+      id: '/_authenticated/_main/clubs'
+      path: '/clubs'
+      fullPath: '/clubs'
+      preLoaderRoute: typeof AuthenticatedMainClubsRouteImport
+      parentRoute: typeof AuthenticatedMainRoute
+    }
+    '/_authenticated/_main/currency': {
+      id: '/_authenticated/_main/currency'
+      path: '/currency'
+      fullPath: '/currency'
+      preLoaderRoute: typeof AuthenticatedMainCurrencyRouteImport
+      parentRoute: typeof AuthenticatedMainRoute
+    }
+    '/_authenticated/_main/dashboard': {
+      id: '/_authenticated/_main/dashboard'
+      path: '/dashboard'
+      fullPath: '/dashboard'
+      preLoaderRoute: typeof AuthenticatedMainDashboardRouteImport
+      parentRoute: typeof AuthenticatedMainRoute
+    }
+    '/_authenticated/_main/learn': {
+      id: '/_authenticated/_main/learn'
+      path: '/learn'
+      fullPath: '/learn'
+      preLoaderRoute: typeof AuthenticatedMainLearnRouteImport
+      parentRoute: typeof AuthenticatedMainRoute
+    }
+    '/_authenticated/_main/profile': {
+      id: '/_authenticated/_main/profile'
+      path: '/profile'
+      fullPath: '/profile'
+      preLoaderRoute: typeof AuthenticatedMainProfileRouteImport
+      parentRoute: typeof AuthenticatedMainRoute
+    }
+    '/_authenticated/_main/restaurants': {
+      id: '/_authenticated/_main/restaurants'
+      path: '/restaurants'
+      fullPath: '/restaurants'
+      preLoaderRoute: typeof AuthenticatedMainRestaurantsRouteImport
+      parentRoute: typeof AuthenticatedMainRoute
+    }
+    '/_authenticated/_main/rooms': {
+      id: '/_authenticated/_main/rooms'
+      path: '/rooms'
+      fullPath: '/rooms'
+      preLoaderRoute: typeof AuthenticatedMainRoomsRouteImport
+      parentRoute: typeof AuthenticatedMainRoute
+    }
+    '/_authenticated/_main/rules': {
+      id: '/_authenticated/_main/rules'
+      path: '/rules'
+      fullPath: '/rules'
+      preLoaderRoute: typeof AuthenticatedMainRulesRouteImport
+      parentRoute: typeof AuthenticatedMainRoute
+    }
+    '/_authenticated/_main/translator': {
+      id: '/_authenticated/_main/translator'
+      path: '/translator'
+      fullPath: '/translator'
+      preLoaderRoute: typeof AuthenticatedMainTranslatorRouteImport
+      parentRoute: typeof AuthenticatedMainRoute
+    }
+    '/_authenticated/_main/listings/$id': {
+      id: '/_authenticated/_main/listings/$id'
+      path: '/listings/$id'
+      fullPath: '/listings/$id'
+      preLoaderRoute: typeof AuthenticatedMainListingsIdRouteImport
+      parentRoute: typeof AuthenticatedMainRoute
+    }
+    '/_authenticated/_main/provider/': {
+      id: '/_authenticated/_main/provider/'
+      path: '/provider'
+      fullPath: '/provider/'
+      preLoaderRoute: typeof AuthenticatedMainProviderIndexRouteImport
+      parentRoute: typeof AuthenticatedMainRoute
+    }
+    '/_authenticated/_main/provider/$id': {
+      id: '/_authenticated/_main/provider/$id'
+      path: '/provider/$id'
+      fullPath: '/provider/$id'
+      preLoaderRoute: typeof AuthenticatedMainProviderIdRouteImport
+      parentRoute: typeof AuthenticatedMainRoute
+    }
+    '/_authenticated/_main/provider/new': {
+      id: '/_authenticated/_main/provider/new'
+      path: '/provider/new'
+      fullPath: '/provider/new'
+      preLoaderRoute: typeof AuthenticatedMainProviderNewRouteImport
+      parentRoute: typeof AuthenticatedMainRoute
+    }
   }
 }
 
+interface AuthenticatedMainRouteChildren {
+  AuthenticatedMainAdminRoute: typeof AuthenticatedMainAdminRoute
+  AuthenticatedMainBenefitsRoute: typeof AuthenticatedMainBenefitsRoute
+  AuthenticatedMainClubsRoute: typeof AuthenticatedMainClubsRoute
+  AuthenticatedMainCurrencyRoute: typeof AuthenticatedMainCurrencyRoute
+  AuthenticatedMainDashboardRoute: typeof AuthenticatedMainDashboardRoute
+  AuthenticatedMainLearnRoute: typeof AuthenticatedMainLearnRoute
+  AuthenticatedMainProfileRoute: typeof AuthenticatedMainProfileRoute
+  AuthenticatedMainRestaurantsRoute: typeof AuthenticatedMainRestaurantsRoute
+  AuthenticatedMainRoomsRoute: typeof AuthenticatedMainRoomsRoute
+  AuthenticatedMainRulesRoute: typeof AuthenticatedMainRulesRoute
+  AuthenticatedMainTranslatorRoute: typeof AuthenticatedMainTranslatorRoute
+  AuthenticatedMainListingsIdRoute: typeof AuthenticatedMainListingsIdRoute
+  AuthenticatedMainProviderIdRoute: typeof AuthenticatedMainProviderIdRoute
+  AuthenticatedMainProviderNewRoute: typeof AuthenticatedMainProviderNewRoute
+  AuthenticatedMainProviderIndexRoute: typeof AuthenticatedMainProviderIndexRoute
+}
+
+const AuthenticatedMainRouteChildren: AuthenticatedMainRouteChildren = {
+  AuthenticatedMainAdminRoute: AuthenticatedMainAdminRoute,
+  AuthenticatedMainBenefitsRoute: AuthenticatedMainBenefitsRoute,
+  AuthenticatedMainClubsRoute: AuthenticatedMainClubsRoute,
+  AuthenticatedMainCurrencyRoute: AuthenticatedMainCurrencyRoute,
+  AuthenticatedMainDashboardRoute: AuthenticatedMainDashboardRoute,
+  AuthenticatedMainLearnRoute: AuthenticatedMainLearnRoute,
+  AuthenticatedMainProfileRoute: AuthenticatedMainProfileRoute,
+  AuthenticatedMainRestaurantsRoute: AuthenticatedMainRestaurantsRoute,
+  AuthenticatedMainRoomsRoute: AuthenticatedMainRoomsRoute,
+  AuthenticatedMainRulesRoute: AuthenticatedMainRulesRoute,
+  AuthenticatedMainTranslatorRoute: AuthenticatedMainTranslatorRoute,
+  AuthenticatedMainListingsIdRoute: AuthenticatedMainListingsIdRoute,
+  AuthenticatedMainProviderIdRoute: AuthenticatedMainProviderIdRoute,
+  AuthenticatedMainProviderNewRoute: AuthenticatedMainProviderNewRoute,
+  AuthenticatedMainProviderIndexRoute: AuthenticatedMainProviderIndexRoute,
+}
+
+const AuthenticatedMainRouteWithChildren =
+  AuthenticatedMainRoute._addFileChildren(AuthenticatedMainRouteChildren)
+
+interface AuthenticatedRouteRouteChildren {
+  AuthenticatedMainRoute: typeof AuthenticatedMainRouteWithChildren
+  AuthenticatedOnboardingRoute: typeof AuthenticatedOnboardingRoute
+}
+
+const AuthenticatedRouteRouteChildren: AuthenticatedRouteRouteChildren = {
+  AuthenticatedMainRoute: AuthenticatedMainRouteWithChildren,
+  AuthenticatedOnboardingRoute: AuthenticatedOnboardingRoute,
+}
+
+const AuthenticatedRouteRouteWithChildren =
+  AuthenticatedRouteRoute._addFileChildren(AuthenticatedRouteRouteChildren)
+
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
+  AuthenticatedRouteRoute: AuthenticatedRouteRouteWithChildren,
+  AuthRoute: AuthRoute,
+  ResetPasswordRoute: ResetPasswordRoute,
 }
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)

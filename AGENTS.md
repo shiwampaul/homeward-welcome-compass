@@ -28,3 +28,11 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project rules
+
+- **Data access goes through server functions.** Pages never query the database from the browser; they call `src/lib/*.functions.ts`, whose handlers use `requireSupabaseAuth` and the helpers in the sibling `*.server.ts`. Why: every read and write is checked against the signed-in person on the server. Exception: listing photo uploads go from the browser straight to the private `listing-photos` bucket, into the person's own folder.
+- **Sign-in is Lovable Cloud auth (email + password, Google).** `/auth` and `/reset-password` are public; `_authenticated/route.tsx` (`ssr: false`) is the only page gate; `__root.tsx` holds the only auth state listener. Why: the session lives in the browser, so a server-side gate loops.
+- **Profiles are keyed by `users.auth_user_id`, not `users.id`.** `users.id` keeps the ID from the original Homeward database so imported saved places and reports stay attached. Why: imported profiles are claimed on first sign-in with a confirmed email by `claimLegacyProfile` (called from `getProfile`).
+- **Route layout:** `_authenticated/_main/` also needs a completed profile and redirects to `/onboarding` otherwise. Guards read the profile with `queryClient.fetchQuery`, never `ensureQueryData`. Why: a cached "no profile" answer would loop people back to onboarding after they create one.
+- **Migration status** lives in `.lovable/migrate-external-project/ledger.json`; update it when imported data or users arrive.
