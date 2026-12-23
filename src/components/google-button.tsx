@@ -2,14 +2,14 @@ import { useState } from "react";
 import { toast } from "sonner";
 import { lovable } from "@/integrations/lovable";
 
-/** Google's own button look: white, grey border, the four-colour G. */
+/** Google's own button look in its light and dark themes, with the four-colour G. */
 export function GoogleButton({ onSignedIn }: { onSignedIn: () => void }) {
   const [busy, setBusy] = useState(false);
   return (
     <button
       type="button"
       disabled={busy}
-      className="inline-flex h-12 w-full cursor-pointer items-center justify-center gap-2.5 rounded-lg border border-[#747775] bg-white px-3 text-sm font-medium text-[#1F1F1F] transition-colors hover:bg-[#F8F9FA] disabled:opacity-60"
+      className="inline-flex h-12 w-full cursor-pointer items-center justify-center gap-2.5 rounded-2xl border border-[#747775] bg-white px-3 text-sm font-medium text-[#1F1F1F] transition-colors hover:bg-[#F8F9FA] disabled:opacity-60 dark:border-[#8E918F] dark:bg-[#131314] dark:text-[#E3E3E3] dark:hover:bg-[#1F1F20]"
       onClick={() => {
         setBusy(true);
         void lovable.auth

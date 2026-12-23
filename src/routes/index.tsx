@@ -2,6 +2,7 @@ import { Link, createFileRoute, useNavigate } from "@tanstack/react-router";
 import { useEffect } from "react";
 import { InstallButton } from "@/components/install-button";
 import { Logo } from "@/components/logo";
+import { ThemeToggle } from "@/components/theme-toggle";
 import { supabase } from "@/integrations/supabase/client";
 import { pageMeta } from "@/lib/seo";
 
@@ -64,6 +65,7 @@ function WelcomePage() {
           <Logo />
           <div className="flex items-center gap-2">
             <InstallButton className="h-10" />
+            <ThemeToggle />
             <Link
               to="/auth"
               className="inline-flex h-10 items-center rounded-lg px-3 text-sm font-medium text-foreground transition-colors hover:bg-card"
@@ -169,13 +171,13 @@ function WelcomePage() {
             {SERVICES.map((s) => (
               <li
                 key={s.title}
-                className="relative flex h-44 flex-col justify-end overflow-hidden rounded-2xl bg-foreground p-4 text-primary-foreground md:h-52"
+                className="relative flex h-44 flex-col justify-end overflow-hidden rounded-2xl bg-scene p-4 text-scene-foreground md:h-52"
               >
                 <img src={s.image} alt="" loading="lazy" className="absolute inset-0 size-full object-cover opacity-60" />
-                <span className="absolute inset-0 bg-linear-to-t from-foreground/90 via-foreground/30 to-transparent" />
+                <span className="absolute inset-0 bg-linear-to-t from-scene/90 via-scene/30 to-transparent" />
                 <span className="relative flex flex-col gap-0.5">
                   <span className="font-display text-lg font-semibold leading-tight">{s.title}</span>
-                  <span className="text-sm text-primary-foreground/80">{s.detail}</span>
+                  <span className="text-sm text-scene-foreground/80">{s.detail}</span>
                 </span>
               </li>
             ))}

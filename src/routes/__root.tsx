@@ -117,6 +117,11 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     ],
     // Keeps the browser's install offer until the Install app button asks for it.
     scripts: [
+      // Applies the saved light or dark choice before the page paints. Dark unless light was chosen.
+      {
+        children:
+          "try{if(localStorage.getItem('homeward-theme')!=='light')document.documentElement.classList.add('dark')}catch(e){document.documentElement.classList.add('dark')}",
+      },
       {
         children:
           "window.addEventListener('beforeinstallprompt',function(e){e.preventDefault();window.__homewardInstall=e;});",
@@ -131,7 +136,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
 
 function RootShell({ children }: { children: ReactNode }) {
   return (
-    <html lang="en">
+    <html lang="en" suppressHydrationWarning>
       <head>
         <HeadContent />
       </head>

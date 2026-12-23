@@ -2,6 +2,7 @@ import { Link } from "@tanstack/react-router";
 import type { Profile } from "@/lib/types";
 import { Avatar, AvatarFallback, AvatarImage } from "@/components/ui/avatar";
 import { Logo } from "./logo";
+import { ThemeToggle } from "./theme-toggle";
 
 const NAV = [
   { to: "/clubs", label: "Clubs" },
@@ -40,14 +41,17 @@ export function AppHeader({ profile }: { profile: Profile }) {
             </Link>
           ))}
         </nav>
-        <Link to="/profile" aria-label="Your profile" className="rounded-full">
-          <Avatar className="size-9">
-            {profile.profile_picture && <AvatarImage src={profile.profile_picture} alt="" />}
-            <AvatarFallback className="bg-secondary text-sm font-medium text-secondary-foreground">
-              {initials}
-            </AvatarFallback>
-          </Avatar>
-        </Link>
+        <div className="flex items-center gap-2">
+          <ThemeToggle className="size-9" />
+          <Link to="/profile" aria-label="Your profile" className="rounded-full">
+            <Avatar className="size-9">
+              {profile.profile_picture && <AvatarImage src={profile.profile_picture} alt="" />}
+              <AvatarFallback className="bg-secondary text-sm font-medium text-secondary-foreground">
+                {initials}
+              </AvatarFallback>
+            </Avatar>
+          </Link>
+        </div>
       </div>
     </header>
   );

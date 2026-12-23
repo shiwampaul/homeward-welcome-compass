@@ -124,14 +124,14 @@ function VisaPage() {
 
   return (
     <>
-      <div className="relative flex min-h-44 flex-col justify-end overflow-hidden rounded-2xl bg-foreground p-6 text-primary-foreground md:min-h-56">
+      <div className="relative flex min-h-44 flex-col justify-end overflow-hidden rounded-2xl bg-scene p-6 text-scene-foreground md:min-h-56">
         <img
           src="/images/service-visa.jpg"
           alt="An open passport with visa stamps"
           fetchPriority="high"
           className="absolute inset-0 size-full object-cover opacity-60"
         />
-        <span className="absolute inset-0 bg-linear-to-t from-foreground/90 via-foreground/30 to-transparent" />
+        <span className="absolute inset-0 bg-linear-to-t from-scene/90 via-scene/30 to-transparent" />
         <div className="relative">
           <BrowseHeader title="Visa tracker" subtitle="" />
           <p className="max-w-xl leading-relaxed text-primary-foreground/85">
