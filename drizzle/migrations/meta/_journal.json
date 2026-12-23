@@ -29,6 +29,13 @@
       "when": 1798003171543,
       "tag": "0003_visa_records",
       "breakpoints": true
+    },
+    {
+      "idx": 4,
+      "version": "7",
+      "when": 1798003754358,
+      "tag": "0004_listing_photos_owner_read",
+      "breakpoints": true
     }
   ]
 }

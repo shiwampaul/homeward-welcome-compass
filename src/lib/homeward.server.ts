@@ -48,11 +48,16 @@ function setListingPhotos(l: Listing, photos: string[]) {
 
 const isStoredPhoto = (p: string) => !p.startsWith("http") && !p.startsWith("/");
 
-/** Uploaded photos are private: swap their stored locations for short-lived viewing addresses. */
-export async function withViewablePhotos<L extends Listing>(db: Db, listings: L[]): Promise<L[]> {
+/**
+ * Uploaded photos are private: swap their stored locations for short-lived viewing addresses.
+ * Pass only listings already read with the caller's own access: people may open files directly
+ * only in their own folder, so the links for other people's listings are made with the admin client.
+ */
+export async function withViewablePhotos<L extends Listing>(_db: Db, listings: L[]): Promise<L[]> {
   const paths = [...new Set(listings.flatMap(listingPhotos).filter(isStoredPhoto))];
   if (paths.length === 0) return listings;
-  const { data } = await db.storage.from(PHOTO_BUCKET).createSignedUrls(paths, 60 * 60);
+  const { supabaseAdmin } = await import("@/integrations/supabase/client.server");
+  const { data } = await supabaseAdmin.storage.from(PHOTO_BUCKET).createSignedUrls(paths, 60 * 60);
   const urls = new Map<string, string>();
   for (const entry of data ?? []) {
     if (entry.path && entry.signedUrl) urls.set(entry.path, entry.signedUrl);
