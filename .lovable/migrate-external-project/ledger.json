@@ -6,78 +6,78 @@
       "capability": "code",
       "source": "Exported Lovable TanStack Start app 'Homeward' (routes, server functions, components, tests)",
       "outcome": "migrate",
-      "status": "pending",
-      "next_action": "Copy source, build, walk through in the browser"
+      "status": "verified",
+      "next_action": "All pages ported; browser walk-through passed; 17 unit tests pass; build OK"
     },
     {
       "capability": "schema",
       "source": "drizzle/migrations 0000-0002 (17 tables, roles, RLS, claim_legacy_profile)",
       "outcome": "migrate",
-      "status": "pending",
-      "next_action": "Recreate in this project's Lovable Cloud database"
+      "status": "verified",
+      "next_action": "Applied as three migrations; admin seed row for the previous project's account left out"
     },
     {
       "capability": "records",
       "source": "Previous project's Lovable Cloud database (no export attached); seed rows inside migrations",
       "outcome": "migrate",
       "status": "pending",
-      "next_action": "Seed rows come with the schema; user exports each table as CSV from the previous project"
+      "next_action": "Starter countries and Germany info are in. User exports each table as CSV from the previous project's database"
     },
     {
       "capability": "auth identities",
       "source": "Lovable Auth managed accounts in the previous project (email code + Google)",
       "outcome": "migrate",
       "status": "pending",
-      "next_action": "Set up sign-in here; user export (id, email) needed; profiles link on first verified sign-in via claim_legacy_profile"
+      "next_action": "Sign-in here is email + password and Google (the previous hosted sign-in with emailed codes is not available in this project). User export (id, email) needed; imported profiles link on first sign-in with a confirmed email. Not verified end to end (no imported users). No admin assigned yet"
     },
     {
       "capability": "authorization",
       "source": "RLS policies + user_roles + server-function checks",
       "outcome": "migrate",
-      "status": "pending",
-      "next_action": "Recreate with schema; verify own-profile and signed-out access"
+      "status": "partly verified",
+      "next_action": "Own-profile create/read/delete verified as a test user; signed-out visitors are sent to sign-in; non-admin is kept out of /admin; second-account isolation and admin flows not exercised"
     },
     {
       "capability": "uploaded file bytes",
       "source": "Bundled images in public/images; listing photos are URL strings",
       "outcome": "migrate",
-      "status": "pending",
-      "next_action": "Copy bundled images"
+      "status": "partly verified",
+      "next_action": "Bundled images copied and shown. Private listing-photos bucket and rules recreated; upload not exercised; photos uploaded in the previous project are not included"
     },
     {
       "capability": "external providers: AI",
       "source": "Lovable AI Gateway (translator, learn)",
       "outcome": "preserve",
-      "status": "pending",
-      "next_action": "Enable AI gateway here and verify"
+      "status": "verified",
+      "next_action": "Translator answered in the browser; lesson generation not exercised"
     },
     {
       "capability": "external providers: geocoding",
       "source": "OpenStreetMap Nominatim (no key)",
       "outcome": "preserve",
-      "status": "pending",
-      "next_action": "Verify"
+      "status": "verified",
+      "next_action": "Profile save with organisation lookup succeeded"
     },
     {
       "capability": "external providers: Google Maps links",
       "source": "plain links",
       "outcome": "preserve",
-      "status": "pending",
+      "status": "verified",
       "next_action": ""
     },
     {
       "capability": "public endpoints",
       "source": "/api/auth/* only",
       "outcome": "migrate",
-      "status": "pending",
-      "next_action": "Verify sign-in endpoints"
+      "status": "verified",
+      "next_action": "None; /api/auth/* removed with the previous sign-in"
     },
     {
       "capability": "callbacks",
       "source": "Lovable Auth /api/auth/*",
       "outcome": "migrate",
-      "status": "pending",
-      "next_action": "Verify sign-in reaches hosted page"
+      "status": "partly verified",
+      "next_action": "Google returns to /auth; Google and email confirmation/reset links not exercised (need a real inbox/account)"
     },
     {
       "capability": "webhooks",
@@ -111,8 +111,8 @@
       "capability": "verification",
       "source": "-",
       "outcome": "-",
-      "status": "pending",
-      "next_action": ""
+      "status": "partly verified",
+      "next_action": "Imported-user first login, Google sign-in, email links, photo upload, provider and admin flows pending"
     }
   ]
 }
