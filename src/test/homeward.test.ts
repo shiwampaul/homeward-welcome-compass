@@ -1,3 +1,4 @@
+import { timeBetween, visaSchema } from "@/lib/visa";
 import { describe, expect, it } from "vitest";
 import { isOpenAt, opensTonight } from "@/lib/geo";
 import { validateProfile } from "@/lib/profile-schema";
@@ -127,5 +128,22 @@ describe("30-day learning plan", () => {
     expect(nextLessonDay([])).toBe(1);
     expect(nextLessonDay([1, 2, 3])).toBe(4);
     expect(nextLessonDay([1, 3])).toBe(2);
+  });
+});
+
+describe("visa tracker", () => {
+  it("counts the time left in years, months and days", () => {
+    expect(timeBetween("2026-01-15", "2028-03-20")).toEqual({ years: 2, months: 2, days: 5, past: false });
+    expect(timeBetween("2026-01-31", "2026-03-01")).toEqual({ years: 0, months: 1, days: 1, past: false });
+    expect(timeBetween("2026-12-23", "2026-12-23")).toEqual({ years: 0, months: 0, days: 0, past: false });
+  });
+  it("marks a date that has already passed", () => {
+    expect(timeBetween("2026-03-10", "2026-01-05")).toEqual({ years: 0, months: 2, days: 5, past: true });
+  });
+  it("accepts student and working visas only, with renewal on or before expiry", () => {
+    expect(visaSchema.safeParse({ visaType: "student", expiryDate: "2027-09-30", renewBy: "2027-06-30" }).success).toBe(true);
+    expect(visaSchema.safeParse({ visaType: "work", expiryDate: "2027-09-30", renewBy: null }).success).toBe(true);
+    expect(visaSchema.safeParse({ visaType: "tourist", expiryDate: "2027-09-30", renewBy: null }).success).toBe(false);
+    expect(visaSchema.safeParse({ visaType: "work", expiryDate: "2027-09-30", renewBy: "2027-10-01" }).success).toBe(false);
   });
 });

@@ -1,0 +1,434 @@
+DE|m|Health|Have health insurance|Everyone living in Germany must hold statutory or private health insurance.
+DE|m|Environment|Sort your household waste|Paper, packaging, glass, organic and residual waste go in separate bins.
+DE|p|Transport|Crossing on a red pedestrian light|Wait for the green signal, even when the road is empty.
+DE|g|Public behaviour|Shops close on Sundays|Most shops are shut on Sundays and public holidays, so shop ahead.
+GB|m|Immigration and visa|Follow your visa conditions|Keep your eVisa details current and stay within your permitted work hours.
+GB|m|Tax|Pay Council Tax|Most households pay it to the local council; full-time students can apply for exemption.
+GB|m|Media|Have a TV Licence|Needed to watch live television or BBC iPlayer on any device.
+GB|m|Driving|Drive on the left|You also need valid insurance, vehicle tax and an MOT for older cars.
+GB|p|Work|Working more than your visa allows|Student visas usually limit work to 20 hours a week in term time.
+GB|p|Public behaviour|Carrying a knife in public|It is a crime to carry most knives without a good reason.
+GB|p|Smoking|Smoking in enclosed public places|Banned in pubs, restaurants, workplaces and on public transport.
+GB|p|Driving|Using a hand-held phone while driving|This brings a fine and penalty points on your licence.
+GB|p|Alcohol and drugs|Possessing illegal drugs|Cannabis and other controlled drugs are illegal to possess or supply.
+GB|g|Public behaviour|Queue and wait your turn|Jumping a queue is considered very rude.
+US|m|Immigration and visa|Keep your status documents valid|Maintain your I-20 or work authorisation and a valid passport at all times.
+US|m|Immigration and visa|Report a change of address|Most non-citizens must report a new address to immigration within 10 days.
+US|m|Tax|File a tax return every year|International students and workers must file federal forms even with little income.
+US|m|Driving|Carry a licence and car insurance|Rules differ by state, so check the state you live in.
+US|p|Work|Working without authorisation|F-1 students may only work on campus or with approved CPT or OPT.
+US|p|Alcohol and drugs|Drinking alcohol under 21|The legal drinking age is 21 in every state.
+US|p|Alcohol and drugs|Carrying open alcohol in public|Most cities ban open containers in streets and in cars.
+US|p|Alcohol and drugs|Cannabis remains illegal federally|Even where a state allows it, use can harm your immigration status.
+US|p|Driving|Drink-driving|It is a serious offence that can also end your visa.
+US|g|Public behaviour|Tipping is expected|Restaurant staff, taxi drivers and barbers usually expect 15 to 20 percent.
+CA|m|Immigration and visa|Keep your study or work permit valid|Apply to extend it before the expiry date.
+CA|m|Immigration and visa|Stay enrolled and make progress|Study permit holders must keep studying at a designated institution.
+CA|m|Tax|File a yearly tax return|Filing also lets you claim tax credits and refunds.
+CA|m|Work|Have a Social Insurance Number|You need a SIN before you start any paid job.
+CA|p|Work|Working more off-campus hours than allowed|Check the current weekly limit that applies to study permit holders.
+CA|p|Alcohol and drugs|Drinking under the legal age|The age is 19 in most provinces and 18 in Alberta, Manitoba and Quebec.
+CA|p|Alcohol and drugs|Taking cannabis across the border|It is legal for adults inside Canada but never across the border.
+CA|p|Driving|Impaired driving|Driving after alcohol or drugs is a criminal offence and can make you inadmissible.
+CA|p|Smoking|Smoking in indoor public places|Smoking and vaping are banned indoors and near entrances.
+CA|g|Driving|Prepare for winter|Winter tyres are required in Quebec and on some British Columbia roads.
+AU|m|Immigration and visa|Follow your visa conditions|Check your conditions on VEVO and keep your details updated.
+AU|m|Health|Keep health cover for your whole stay|Students need Overseas Student Health Cover for the full visa period.
+AU|m|Tax|Have a Tax File Number and lodge a return|Apply for a TFN before working and lodge a tax return each year.
+AU|m|Driving|Drive on the left and wear seatbelts|Everyone in the car must wear a seatbelt.
+AU|m|Transport|Wear a helmet when cycling|Bicycle helmets are compulsory across Australia.
+AU|p|Work|Working more hours than your visa allows|Student visas cap work hours per fortnight during study periods.
+AU|p|Environment|Bringing in undeclared food or plants|Declare food, plant and animal items at the border or face heavy fines.
+AU|p|Driving|Using a phone while driving|Cameras detect phone use and fines are large.
+AU|p|Smoking|Smoking in enclosed public places|Also banned in many outdoor dining areas and near playgrounds.
+AU|p|Alcohol and drugs|Drinking in alcohol-free zones|Many streets, parks and beaches ban alcohol.
+FR|m|Immigration and visa|Validate your long-stay visa|Validate a VLS-TS online within three months of arriving.
+FR|m|Public behaviour|Carry identification|Police can ask you to prove your identity and right to stay.
+FR|m|Housing|Have home insurance|Tenants must hold home insurance for the place they rent.
+FR|m|Tax|Declare your income each year|Residents file a yearly income declaration, even with low income.
+FR|m|Transport|Validate your transport ticket|Stamp or tap your ticket before travel or pay a fine.
+FR|p|Work|Working beyond the student limit|Students may work up to 964 hours a year.
+FR|p|Public behaviour|Covering your face in public|Full face coverings are banned in public places.
+FR|p|Smoking|Smoking in enclosed public places|Banned in cafes, restaurants, stations and workplaces.
+FR|p|Driving|Using a phone or earphones while driving|Both are banned for drivers and cyclists.
+FR|g|Public behaviour|Greet people first|Say bonjour when entering a shop or starting a conversation.
+NL|m|Residential registration|Register at the town hall|Register with the municipality (BRP) within five days of arriving.
+NL|m|Health|Take out Dutch health insurance when you work|Anyone who works or lives here long-term must have basic insurance.
+NL|m|Public behaviour|Carry identification|Everyone aged 14 and over must be able to show valid ID.
+NL|m|Transport|Use lights on your bicycle at night|Front and rear lights are required in the dark.
+NL|m|Transport|Check in and out on public transport|Tap in and out each trip or you are charged a penalty.
+NL|p|Transport|Holding a phone while cycling|Using a hand-held phone on a bicycle is fined.
+NL|p|Alcohol and drugs|Using drugs outside permitted places|Cannabis is only tolerated in licensed coffeeshops, and hard drugs are illegal.
+NL|p|Alcohol and drugs|Drinking in public where banned|Many city centres ban alcohol in the street.
+NL|p|Work|Working without the right permit|Many non-EU students need a work permit and have limited hours.
+NL|g|Public behaviour|Be on time and book ahead|Appointments are expected, even for social visits.
+IE|m|Immigration and visa|Register your immigration permission|Non-EEA nationals staying over 90 days must register and get an IRP card.
+IE|m|Work|Get a PPS number|You need a PPSN to work and to deal with tax and public services.
+IE|m|Media|Have a TV licence|Any home with a television needs a licence.
+IE|m|Driving|Drive on the left|You also need insurance, motor tax and an NCT for older cars.
+IE|p|Work|Working more than the student limit|Stamp 2 students may work 20 hours a week in term and 40 in holidays.
+IE|p|Smoking|Smoking in indoor workplaces|Includes pubs, restaurants and public transport.
+IE|p|Alcohol and drugs|Drinking alcohol in public places|Many towns have by-laws banning street drinking.
+IE|p|Alcohol and drugs|Possessing illegal drugs|Cannabis and other controlled drugs are illegal.
+IE|p|Driving|Drink-driving|Limits are low and penalties include a driving ban.
+IE|g|Housing|Know your rights as a tenant|Tenancies should be registered with the Residential Tenancies Board.
+ES|m|Immigration and visa|Get your foreigner ID|Apply for your TIE card within a month of arriving on a long-stay visa.
+ES|m|Residential registration|Register at the town hall|Sign on the padron at your local town hall.
+ES|m|Public behaviour|Carry identification|You must be able to show your passport or TIE when asked.
+ES|m|Driving|Carry safety equipment in the car|Reflective vests and warning devices are required.
+ES|p|Alcohol and drugs|Drinking alcohol in the street|Street drinking is fined in most cities.
+ES|p|Smoking|Smoking in enclosed public places|Also banned near schools, hospitals and playgrounds.
+ES|p|Public behaviour|Walking in swimwear away from the beach|Several coastal cities fine this.
+ES|p|Work|Working beyond your permit|Students may work part-time only if it does not clash with their studies.
+ES|p|Noise|Loud noise at night|Noise rules are strict in residential buildings late at night.
+ES|g|Public behaviour|Expect later hours|Lunch and dinner are late, and many shops close in the afternoon.
+IT|m|Immigration and visa|Apply for a residence permit|Apply for the permesso di soggiorno within eight working days of arrival.
+IT|m|Public behaviour|Carry identification|Keep your passport and permit, or copies, with you.
+IT|m|Tax|Get a tax code|You need a codice fiscale for rent, a bank account and work.
+IT|m|Transport|Validate your ticket|Stamp paper tickets before boarding trains and buses.
+IT|m|Driving|Keep headlights on outside towns|Dipped headlights are required on motorways and rural roads.
+IT|p|Driving|Driving into restricted traffic zones|ZTL areas in historic centres are camera-controlled and fined.
+IT|p|Public behaviour|Eating or sitting on monuments|Rome, Florence and Venice fine people for this.
+IT|p|Public behaviour|Buying counterfeit goods|Buyers of fake goods can be fined too.
+IT|p|Work|Working over the student limit|Students may work up to 20 hours a week.
+IT|g|Public behaviour|Dress modestly in churches|Cover shoulders and knees when visiting churches.
+PT|m|Immigration and visa|Hold a valid residence permit|Apply or renew through the immigration agency AIMA before your visa ends.
+PT|m|Tax|Get a tax number|You need a NIF for rent, a bank account, a phone contract and work.
+PT|m|Work|Register with social security|You need a NISS number to work legally.
+PT|m|Public behaviour|Carry identification|Carry your residence card or passport.
+PT|m|Driving|Carry safety equipment in the car|A reflective vest and warning triangle are required.
+PT|p|Driving|Using a phone while driving|Hand-held phone use is fined.
+PT|p|Alcohol and drugs|Selling or supplying drugs|Personal use is treated as an administrative matter, but trafficking is a crime.
+PT|p|Smoking|Smoking in enclosed public places|Banned in most indoor public and work spaces.
+PT|p|Environment|Lighting fires in summer|Fires and barbecues are banned in rural areas during fire-risk periods.
+PT|g|Housing|Ask for a written rental contract|A registered contract protects you and is needed for many applications.
+SE|m|Residential registration|Register with the Tax Agency|If staying a year or more, register to get a personal identity number.
+SE|m|Immigration and visa|Keep your residence permit valid|Apply to extend it before it expires.
+SE|m|Driving|Use headlights at all times|Dipped headlights are required day and night.
+SE|m|Driving|Use winter tyres in winter conditions|Required from December to March when roads are wintry.
+SE|p|Alcohol and drugs|Using any illegal drug|Even personal use of drugs is a crime in Sweden.
+SE|p|Alcohol and drugs|Buying strong alcohol under 20|Strong alcohol is sold only at Systembolaget to people aged 20 and over.
+SE|p|Driving|Drink-driving|The limit is very low, at 0.02 percent.
+SE|p|Smoking|Smoking in outdoor public areas|Banned at outdoor restaurants, stations, bus stops and playgrounds.
+SE|p|Environment|Damaging nature|You may roam freely, but must not disturb or destroy.
+SE|g|Public behaviour|Queue and take off your shoes|Take a queue number in shops and remove shoes when visiting homes.
+CH|m|Residential registration|Register with your commune|Register at the residents' office within 14 days of arriving.
+CH|m|Health|Take out health insurance|Basic health insurance is compulsory within three months of arrival.
+CH|m|Media|Pay the radio and TV fee|Every household pays the Serafe fee.
+CH|m|Driving|Buy a motorway sticker|A yearly vignette is required to use motorways.
+CH|m|Environment|Use the official rubbish bags|Many communes require taxed bags and fine other bags.
+CH|p|Noise|Noise during quiet hours|Quiet is expected at night, at lunchtime and all day Sunday.
+CH|p|Work|Working beyond student limits|Non-EU students may work 15 hours a week, usually after six months.
+CH|p|Driving|Speeding|Fines are very high and can depend on your income.
+CH|p|Transport|Travelling without a valid ticket|Inspectors issue surcharges on the spot.
+CH|g|Public behaviour|Be punctual|Being on time is taken seriously.
+AT|m|Residential registration|Register your address|Get a Meldezettel within three days of moving in.
+AT|m|Health|Have health insurance|Students and workers must be insured.
+AT|m|Driving|Buy a motorway sticker|A vignette is required on motorways and expressways.
+AT|m|Public behaviour|Carry identification|Foreign nationals should be able to show ID.
+AT|m|Driving|Use winter tyres in winter conditions|Required from November to mid-April when roads are wintry.
+AT|p|Public behaviour|Covering your face in public|Full face coverings are banned in public.
+AT|p|Smoking|Smoking in bars and restaurants|Smoking is banned in all hospitality venues.
+AT|p|Noise|Noise during night quiet hours|Quiet is expected from 10 pm to 6 am.
+AT|p|Work|Working over the student limit|Non-EU students may work up to 20 hours a week with a permit.
+AT|g|Public behaviour|Shops close on Sundays|Most shops are shut on Sundays.
+BE|m|Residential registration|Register at your commune|Register within eight working days of arriving.
+BE|m|Public behaviour|Carry identification|Everyone aged 15 and over must carry ID.
+BE|m|Health|Join a health insurance fund|Sign up with a mutuelle to be reimbursed for care.
+BE|m|Elections|Vote if you are registered|Voting is compulsory for registered voters.
+BE|m|Environment|Sort your waste|Use the official bags and collection days.
+BE|p|Public behaviour|Covering your face in public|Full face coverings are banned.
+BE|p|Work|Working beyond student limits|Student jobs have a yearly hour limit.
+BE|p|Smoking|Smoking in enclosed public places|Banned in cafes, restaurants and stations.
+BE|p|Driving|Using a phone while driving|Hand-held phone use is fined.
+BE|g|Public behaviour|Know the local language|Use Dutch in Flanders and French in Wallonia; Brussels is bilingual.
+PL|m|Immigration and visa|Hold a valid residence permit|Apply for a temporary residence card before your visa ends.
+PL|m|Residential registration|Register your address|Register your stay if it lasts longer than 30 days.
+PL|m|Public behaviour|Carry identification|Carry your passport or residence card.
+PL|m|Driving|Keep headlights on all year|Dipped headlights are required day and night.
+PL|p|Alcohol and drugs|Drinking alcohol in public places|Banned in streets, parks and squares.
+PL|p|Transport|Crossing the road outside crossings|Jaywalking and crossing on red are fined.
+PL|p|Driving|Drink-driving|The limit is very low, at 0.02 percent.
+PL|p|Alcohol and drugs|Possessing drugs|Possession of any amount can be prosecuted.
+PL|p|Smoking|Smoking at stops and in public buildings|Includes bus and tram stops.
+PL|g|Public behaviour|Sunday trading is limited|Most large shops close on most Sundays.
+NZ|m|Immigration and visa|Follow your visa conditions|Check your conditions and renew before your visa expires.
+NZ|m|Tax|Get an IRD number|You need it before starting work.
+NZ|m|Driving|Drive on the left|Seatbelts are compulsory for everyone.
+NZ|m|Transport|Wear a helmet when cycling|Helmets are compulsory.
+NZ|m|Environment|Declare food and outdoor gear at the border|Biosecurity fines are issued on the spot.
+NZ|p|Work|Working over your visa hours|Check the weekly limit printed on your student visa.
+NZ|p|Smoking|Smoking indoors in public places|Banned in workplaces, bars, restaurants and schools.
+NZ|p|Alcohol and drugs|Drinking in alcohol ban areas|Many town centres and beaches are alcohol-free.
+NZ|p|Driving|Using a phone while driving|Hand-held use is fined.
+NZ|g|Public behaviour|Respect Maori customs|Take off shoes in a wharenui and do not sit on tables.
+SG|m|Immigration and visa|Carry your pass|Keep your Student's Pass or work pass valid and with you.
+SG|m|Transport|Give up reserved seats|Priority seats are for those who need them.
+SG|p|Public behaviour|Littering|Fines are high and repeat offenders do corrective work.
+SG|p|Public behaviour|Bringing in or selling chewing gum|Importing and selling gum is banned.
+SG|p|Smoking|Smoking outside designated areas|Banned in most public places, and e-cigarettes are illegal.
+SG|p|Transport|Eating or drinking on public transport|Fined on trains and in stations.
+SG|p|Alcohol and drugs|Using or carrying drugs|Penalties are severe and include the death penalty for trafficking.
+SG|p|Alcohol and drugs|Drinking in public late at night|Banned from 10.30 pm to 7 am.
+SG|p|Public behaviour|Vandalism|Graffiti and vandalism can be punished with caning.
+SG|p|Work|Working without permission|Foreign students may work only under strict conditions.
+AE|m|Immigration and visa|Carry your Emirates ID|Residents must hold a valid Emirates ID and residence visa.
+AE|m|Public behaviour|Dress modestly in public places|Cover shoulders and knees in malls, offices and government buildings.
+AE|p|Alcohol and drugs|Drinking alcohol in public|Drink only in licensed venues or at home; being drunk in public is an offence.
+AE|p|Alcohol and drugs|Using or carrying drugs|Zero tolerance, including for some medicines without a prescription.
+AE|p|Public behaviour|Swearing or rude gestures|Insults, including online and in messages, are criminal offences.
+AE|p|Public behaviour|Public displays of affection|Kissing and intimate contact in public can lead to arrest.
+AE|p|Public behaviour|Photographing people without consent|Also avoid photographing government and military buildings.
+AE|p|Public behaviour|Eating or drinking in public in Ramadan|Avoid this in daylight hours and follow local guidance.
+AE|p|Driving|Drink-driving|There is zero tolerance for alcohol when driving.
+AE|p|Work|Working outside your visa sponsor|You may only work for the employer or permit on your visa.
+JP|m|Immigration and visa|Carry your residence card|Foreign residents must carry the zairyu card at all times.
+JP|m|Residential registration|Register your address|Register at the city office within 14 days of moving.
+JP|m|Health|Join National Health Insurance|Residents staying over three months must enrol.
+JP|m|Pension|Join the national pension|Residents aged 20 to 59 must enrol; students can ask to defer.
+JP|m|Environment|Sort rubbish by local rules|Follow the collection calendar for each type of waste.
+JP|p|Work|Working without permission|Students need a work permit and may work up to 28 hours a week.
+JP|p|Alcohol and drugs|Using or carrying drugs|Penalties are strict and include deportation.
+JP|p|Alcohol and drugs|Drinking or smoking under 20|The legal age for both is 20.
+JP|p|Smoking|Smoking while walking|Many cities fine street smoking outside marked areas.
+JP|g|Public behaviour|Keep quiet on trains|Avoid phone calls and loud talk on public transport.
+KR|m|Immigration and visa|Get your residence card|Register within 90 days of arrival and carry the card.
+KR|m|Immigration and visa|Report changes to immigration|Report a new address or school within 14 days.
+KR|m|Health|Join National Health Insurance|Foreign residents staying six months or more are enrolled.
+KR|m|Environment|Use the official rubbish bags|Separate food waste and recycling.
+KR|p|Work|Working without permission|Students need approval for part-time work, with hour limits.
+KR|p|Alcohol and drugs|Using drugs, even abroad|Drug use is strictly punished.
+KR|p|Smoking|Smoking in non-smoking zones|Banned near stations, bus stops and in many streets.
+KR|p|Driving|Drink-driving|Limits are low and penalties are heavy.
+KR|p|Public behaviour|Filming people without consent|Secret filming is a serious crime.
+KR|g|Public behaviour|Respect elders|Use polite language and give up priority seats.
+IN|m|Immigration and visa|Register with the FRRO|Most foreigners staying over 180 days must register within 14 days.
+IN|m|Immigration and visa|Keep your visa and passport valid|Overstaying leads to fines and a possible ban.
+IN|m|Public behaviour|Carry identification|Carry copies of your passport and visa.
+IN|p|Work|Working on a student or tourist visa|Paid work needs an employment visa.
+IN|p|Alcohol and drugs|Drinking alcohol in dry states|Alcohol is banned in states such as Gujarat and Bihar.
+IN|p|Alcohol and drugs|Possessing drugs|Punished with long prison terms.
+IN|p|Smoking|Smoking in public places|Banned, and e-cigarettes are illegal.
+IN|p|Immigration and visa|Entering restricted areas without a permit|Some border and island regions need a special permit.
+IN|p|Public behaviour|Disrespecting the flag or anthem|Insulting national symbols is an offence.
+IN|g|Public behaviour|Take off shoes at places of worship|Dress modestly when visiting temples, mosques and gurdwaras.
+PK|m|Immigration and visa|Keep your visa valid|Apply for extensions online before it ends.
+PK|m|Immigration and visa|Register with the police if required|Some nationalities must register on arrival.
+PK|m|Public behaviour|Carry identification|Carry your passport and visa copies.
+PK|m|Public behaviour|Dress modestly|Cover arms and legs, especially outside big cities.
+PK|p|Alcohol and drugs|Drinking alcohol as a Muslim|Non-Muslims may buy alcohol only with a permit.
+PK|p|Public behaviour|Insulting religion|Blasphemy laws carry very severe penalties.
+PK|p|Alcohol and drugs|Possessing drugs|Punished with long prison terms.
+PK|p|Public behaviour|Photographing military sites|Also avoid bridges, airports and border areas.
+PK|p|Immigration and visa|Travelling to restricted areas without permission|Some regions need a no-objection certificate.
+PK|g|Public behaviour|Respect Ramadan|Avoid eating or drinking in public in daylight hours.
+BD|m|Immigration and visa|Keep your visa valid|Extend it at the immigration office before it expires.
+BD|m|Public behaviour|Carry identification|Carry your passport and visa copies.
+BD|m|Public behaviour|Dress modestly|Cover shoulders and legs in public.
+BD|m|Work|Have a work permit|Foreign workers need a permit from the relevant authority.
+BD|p|Alcohol and drugs|Buying alcohol without a permit|Alcohol is restricted to licensed venues and permit holders.
+BD|p|Alcohol and drugs|Possessing drugs|Penalties are severe.
+BD|p|Smoking|Smoking in public places|Fined in public buildings and on transport.
+BD|p|Environment|Using thin plastic bags|Polythene shopping bags are banned.
+BD|p|Public behaviour|Hurting religious feelings|Offending religion, including online, is an offence.
+BD|g|Public behaviour|Respect Ramadan|Avoid eating in public in daylight hours.
+NP|m|Immigration and visa|Keep your visa valid|Extend it at the Department of Immigration; overstays are fined per day.
+NP|m|Immigration and visa|Get permits for trekking areas|Many trekking and restricted regions need permits.
+NP|m|Public behaviour|Carry identification|Carry your passport or a copy.
+NP|m|Work|Have a work permit|Working on a tourist or student visa is not allowed.
+NP|p|Alcohol and drugs|Possessing drugs|Cannabis and other drugs are illegal.
+NP|p|Public behaviour|Killing cows|The cow is protected and harming one is a crime.
+NP|p|Smoking|Smoking in public places|Banned in public buildings and transport.
+NP|p|Public behaviour|Converting others to a religion|Proselytising is illegal.
+NP|p|Environment|Taking antiques out of the country|Items over 100 years old may not be exported.
+NP|g|Public behaviour|Walk clockwise around shrines|Remove shoes before entering temples.
+LK|m|Immigration and visa|Keep your visa valid|Extend it with the Department of Immigration and Emigration.
+LK|m|Public behaviour|Carry identification|Carry your passport or a copy.
+LK|m|Public behaviour|Dress modestly at religious sites|Cover shoulders and knees and remove shoes and hats.
+LK|m|Work|Have the right visa to work|Paid work needs a residence visa with work rights.
+LK|p|Public behaviour|Disrespecting Buddha images|Posing with your back to a statue or wearing Buddha images can lead to arrest.
+LK|p|Alcohol and drugs|Possessing drugs|Penalties are severe.
+LK|p|Alcohol and drugs|Buying alcohol on religious days|Alcohol sales stop on Poya days.
+LK|p|Smoking|Smoking or drinking in public places|Both are fined.
+LK|p|Public behaviour|Photographing military sites|Avoid photos of security installations.
+LK|g|Public behaviour|Use your right hand|Eat and pass items with the right hand.
+CN|m|Residential registration|Register with the police|Register your address within 24 hours of arriving or moving.
+CN|m|Immigration and visa|Get a residence permit|Apply within 30 days of entry on a study or work visa.
+CN|m|Public behaviour|Carry your passport|Police can ask to see it at any time.
+CN|m|Communication|Register your phone with real ID|SIM cards and many apps need identity checks.
+CN|p|Work|Working without permission|Students need approval for any part-time work or internship.
+CN|p|Alcohol and drugs|Using or carrying drugs|Penalties are very severe.
+CN|p|Communication|Using unapproved VPN services|Many foreign websites are blocked and unapproved VPNs are not allowed.
+CN|p|Public behaviour|Unapproved religious or political activity|Preaching, protests and political gatherings are restricted.
+CN|p|Public behaviour|Photographing military or government sites|This can lead to detention.
+CN|g|Public behaviour|Set up mobile payment|Most daily payments are made by phone.
+VN|m|Residential registration|Register your stay|Your landlord or hotel must register you with local police.
+VN|m|Immigration and visa|Keep your visa or residence card valid|Overstaying is fined.
+VN|m|Transport|Wear a helmet on motorbikes|Helmets are compulsory for riders and passengers.
+VN|m|Driving|Hold a valid licence to ride|You need a recognised licence for motorbikes over 50cc.
+VN|p|Alcohol and drugs|Using or carrying drugs|Penalties are very severe.
+VN|p|Driving|Riding after any alcohol|There is zero tolerance for alcohol when driving.
+VN|p|Work|Working without a work permit|Foreign workers need a permit or an exemption.
+VN|p|Public behaviour|Criticising the state|Anti-government posts and protests are offences.
+VN|p|Public behaviour|Photographing military sites|Avoid border posts and military areas.
+VN|g|Public behaviour|Dress respectfully at temples|Cover shoulders and knees.
+PH|m|Immigration and visa|Register for an ACR I-Card|Foreigners staying over 59 days must get one.
+PH|m|Immigration and visa|Report to immigration each year|Registered foreigners make an annual report early in the year.
+PH|m|Immigration and visa|Get clearance before leaving|After six months you need an exit clearance.
+PH|m|Public behaviour|Carry identification|Carry your passport or ACR card.
+PH|p|Alcohol and drugs|Using or carrying drugs|Penalties are very severe.
+PH|p|Work|Working without a permit|Foreign workers need an Alien Employment Permit.
+PH|p|Smoking|Smoking in public places|Banned nationwide outside designated areas.
+PH|p|Public behaviour|Joining political rallies|Foreigners may not take part in political activity.
+PH|p|Environment|Littering|Fined under local and national rules.
+PH|g|Public behaviour|Show respect to elders|Use polite forms such as po and opo.
+ID|m|Immigration and visa|Hold a stay permit|Students and workers need a KITAS and must keep it valid.
+ID|m|Residential registration|Report your address|Register with local authorities after you arrive.
+ID|m|Public behaviour|Carry identification|Carry your passport or KITAS.
+ID|m|Transport|Wear a helmet on motorbikes|You also need a valid licence to ride.
+ID|p|Alcohol and drugs|Using or carrying drugs|Penalties include the death penalty for trafficking.
+ID|p|Work|Working without a work permit|Working on the wrong visa leads to deportation.
+ID|p|Public behaviour|Insulting religion|Blasphemy is a criminal offence.
+ID|p|Alcohol and drugs|Drinking alcohol in Aceh|Aceh province applies sharia rules.
+ID|p|Public behaviour|Disrespecting sacred sites|Dress properly and follow rules at temples, especially in Bali.
+ID|g|Public behaviour|Use your right hand|Give and receive things with the right hand.
+TR|m|Immigration and visa|Get a residence permit|Apply before your visa or visa-free period ends.
+TR|m|Public behaviour|Carry identification|Carry your passport or residence card.
+TR|m|Health|Have health insurance|Required for a residence permit.
+TR|m|Communication|Register a foreign phone|Phones from abroad must be registered to keep working on local SIMs.
+TR|p|Public behaviour|Insulting the nation, flag or Ataturk|This is a criminal offence.
+TR|p|Alcohol and drugs|Using or carrying drugs|Punished with long prison terms.
+TR|p|Smoking|Smoking in enclosed public places|Banned indoors and on public transport.
+TR|p|Work|Working without a work permit|Students have limited work rights.
+TR|p|Environment|Taking antiques or historic stones|Exporting them is illegal.
+TR|g|Public behaviour|Dress modestly in mosques|Remove shoes; women cover their hair.
+NG|m|Immigration and visa|Get your residence permit|Foreign residents need a CERPAC card.
+NG|m|Public behaviour|Carry identification|Carry your passport or permit copies.
+NG|m|Work|Have a work permit|Employers must hold an expatriate quota for you.
+NG|m|Driving|Carry vehicle papers|Police and road safety officers check them often.
+NG|p|Alcohol and drugs|Possessing drugs|Penalties are severe.
+NG|p|Public behaviour|Same-sex relationships|These are criminalised by law.
+NG|p|Alcohol and drugs|Drinking alcohol in sharia states|Some northern states ban alcohol.
+NG|p|Public behaviour|Photographing government or military sites|This can lead to arrest.
+NG|p|Environment|Bringing in banned goods|Many imported items are prohibited.
+NG|g|Public behaviour|Greet people properly|Greetings and respect for elders matter.
+GH|m|Immigration and visa|Get a residence permit|Apply through the Ghana Immigration Service.
+GH|m|Residential registration|Get the non-citizen Ghana Card|Foreigners staying over 90 days must register.
+GH|m|Public behaviour|Carry identification|Carry your passport or Ghana Card.
+GH|m|Work|Have a work permit|Needed for any paid job.
+GH|p|Alcohol and drugs|Possessing drugs|Penalties are severe.
+GH|p|Public behaviour|Same-sex sexual acts|These are criminalised.
+GH|p|Public behaviour|Photographing military and government sites|Ask before taking photos.
+GH|p|Public behaviour|Wearing camouflage clothing|Military-style clothing is banned for civilians.
+GH|p|Smoking|Smoking in public places|Banned outside designated areas.
+GH|g|Public behaviour|Use your right hand|Greet, eat and give with the right hand.
+KE|m|Immigration and visa|Register as a foreign national|Foreigners staying over 90 days must get an alien card.
+KE|m|Immigration and visa|Hold a pupil pass or work permit|Needed to study or work.
+KE|m|Public behaviour|Carry identification|Carry your passport or alien card.
+KE|m|Driving|Drive on the left|Wear seatbelts, including in minibuses.
+KE|p|Environment|Using plastic carrier bags|Making, selling or carrying them is banned with heavy fines.
+KE|p|Smoking|Smoking in public places|Allowed only in designated areas.
+KE|p|Alcohol and drugs|Possessing drugs|Penalties are severe.
+KE|p|Public behaviour|Photographing government buildings|Includes airports and military sites.
+KE|p|Environment|Buying wildlife products|Ivory and animal trophies are illegal.
+KE|g|Public behaviour|Dress modestly on the coast|Especially in Mombasa and Lamu.
+ZA|m|Immigration and visa|Keep your visa valid|Apply to renew at least 60 days before it expires.
+ZA|m|Public behaviour|Carry identification|Carry your passport or a certified copy.
+ZA|m|Health|Keep medical cover|Study visa holders must have medical aid for their whole stay.
+ZA|m|Driving|Drive on the left|Seatbelts are compulsory.
+ZA|p|Work|Working over the student limit|Study visa holders may work up to 20 hours a week in term.
+ZA|p|Alcohol and drugs|Drinking alcohol in public places|Includes streets, parks and beaches.
+ZA|p|Alcohol and drugs|Using cannabis in public|Private adult use is allowed, but public use and selling are not.
+ZA|p|Smoking|Smoking in enclosed public places|Banned indoors and near entrances.
+ZA|p|Driving|Using a phone while driving|Hand-held use is fined.
+ZA|g|Driving|Know the four-way stop rule|The first car to arrive goes first.
+EG|m|Immigration and visa|Get a residence permit|Apply before your entry visa ends.
+EG|m|Public behaviour|Carry identification|Carry your passport and permit.
+EG|m|Public behaviour|Dress modestly|Especially outside tourist resorts.
+EG|m|Work|Have a work permit|Needed for any paid job.
+EG|p|Alcohol and drugs|Drinking alcohol in the street|Alcohol is allowed only in licensed venues.
+EG|p|Alcohol and drugs|Possessing drugs|Penalties include long prison terms.
+EG|p|Public behaviour|Photographing military sites|Also bridges, canals and government buildings.
+EG|p|Public behaviour|Flying a drone without a permit|Bringing in or using one needs prior approval.
+EG|p|Public behaviour|Public displays of affection|Kissing in public can cause trouble.
+EG|g|Public behaviour|Respect Ramadan|Avoid eating in public in daylight hours.
+MA|m|Immigration and visa|Get a residence card|Apply within 90 days of arriving.
+MA|m|Public behaviour|Carry identification|Carry your passport or residence card.
+MA|m|Public behaviour|Dress modestly|Especially in rural areas and medinas.
+MA|m|Work|Have a work contract approved|Foreign workers need an approved contract.
+MA|p|Public behaviour|Criticising the king, Islam or the country's borders|These are criminal offences.
+MA|p|Alcohol and drugs|Drinking alcohol in public|Alcohol is allowed only in licensed venues.
+MA|p|Alcohol and drugs|Possessing drugs|Cannabis is illegal for personal use.
+MA|p|Public behaviour|Sex outside marriage|Sexual relations outside marriage are criminalised.
+MA|p|Public behaviour|Flying a drone without permission|Drones are restricted.
+MA|g|Public behaviour|Respect Ramadan|Avoid eating in public in daylight hours.
+BR|m|Immigration and visa|Register with the Federal Police|Register within 90 days of arrival to get your migration card.
+BR|m|Tax|Get a CPF number|Needed for a bank account, phone and rent.
+BR|m|Public behaviour|Carry identification|Carry your migration card or a passport copy.
+BR|m|Driving|Keep headlights on on highways|Dipped headlights are required in daytime on highways.
+BR|p|Driving|Driving after any alcohol|There is zero tolerance for alcohol when driving.
+BR|p|Work|Working over the student limit|Student visa holders have limited work rights.
+BR|p|Alcohol and drugs|Selling or carrying drugs|Trafficking carries long prison terms.
+BR|p|Smoking|Smoking in enclosed public places|Banned nationwide.
+BR|p|Public behaviour|Racist insults|Racism is a serious crime with no bail.
+BR|g|Elections|Voting is for citizens|Voting is compulsory for Brazilians, not for foreign residents.
+MX|m|Immigration and visa|Exchange your visa for a resident card|Do this within 30 days of entering.
+MX|m|Immigration and visa|Report changes to immigration|Report a new address, job or marital status within 90 days.
+MX|m|Public behaviour|Carry identification|Carry your resident card or a copy.
+MX|m|Tax|Get a tax number if you work|Workers need an RFC.
+MX|p|Public behaviour|Taking part in politics|Foreigners may not take part in the country's political affairs.
+MX|p|Alcohol and drugs|Drinking alcohol in the street|Fined in most cities.
+MX|p|Alcohol and drugs|Possessing drugs|Penalties can be severe.
+MX|p|Smoking|Smoking in public places|Banned in most public places, including parks and beaches.
+MX|p|Work|Working without permission|Your resident card must allow paid work.
+MX|g|Public behaviour|Tipping is customary|Around 10 to 15 percent in restaurants.
+CO|m|Immigration and visa|Register your visa|Get a foreigner ID within 15 days if your visa is longer than three months.
+CO|m|Public behaviour|Carry identification|Carry your foreigner ID or passport.
+CO|m|Health|Have health insurance|Required for most visas.
+CO|m|Driving|Follow driving restrictions|Big cities restrict driving by number plate on set days.
+CO|p|Alcohol and drugs|Using drugs in public|Trafficking is severely punished.
+CO|p|Alcohol and drugs|Drinking alcohol in the street|Fined under the police code.
+CO|p|Work|Working without a visa that allows it|Check the permitted activity on your visa.
+CO|p|Environment|Taking wildlife or historic objects|Exporting them is illegal.
+CO|p|Smoking|Smoking in enclosed public places|Banned indoors.
+CO|g|Public behaviour|Greet people politely|Use formal greetings with people you do not know.
+AR|m|Immigration and visa|Apply for residency|Apply for temporary residency to study or work.
+AR|m|Public behaviour|Get your DNI|Residents receive a national identity document and should carry it.
+AR|m|Tax|Get a tax number to work|Workers need a CUIL.
+AR|m|Driving|Keep headlights on on highways|Dipped headlights are required at all times on routes.
+AR|p|Driving|Driving after alcohol|National law sets zero tolerance.
+AR|p|Smoking|Smoking in enclosed public places|Banned nationwide.
+AR|p|Alcohol and drugs|Selling or carrying drugs|Trafficking is severely punished.
+AR|p|Work|Working without residency|Formal work needs legal residency.
+AR|p|Environment|Bringing in fresh food undeclared|Border checks are strict.
+AR|g|Elections|Voting is for citizens|Voting is compulsory for Argentine citizens.
+IR|m|Immigration and visa|Keep your visa valid|Extend it at the police immigration office.
+IR|m|Public behaviour|Follow the dress code|Women must cover their hair and wear loose clothing; men avoid shorts.
+IR|m|Public behaviour|Carry identification|Carry your passport or a copy.
+IR|m|Work|Have a work permit|Needed for any paid job.
+IR|p|Alcohol and drugs|Drinking or carrying alcohol|Alcohol is banned.
+IR|p|Alcohol and drugs|Using or carrying drugs|Penalties include the death penalty.
+IR|p|Public behaviour|Public contact between unmarried men and women|Public displays of affection are forbidden.
+IR|p|Public behaviour|Photographing government or military sites|This can lead to arrest.
+IR|p|Communication|Using satellite dishes or blocked services|Many are restricted.
+IR|p|Public behaviour|Same-sex relations|These are criminalised.
+UA|m|Immigration and visa|Get a temporary residence permit|Students and workers need one.
+UA|m|Residential registration|Register your address|Register your place of residence.
+UA|m|Public behaviour|Carry identification|Carry your passport or permit.
+UA|m|Public behaviour|Obey curfews and air-raid alerts|Follow martial law rules.
+UA|p|Public behaviour|Photographing military sites or checkpoints|Also damage sites and air defences.
+UA|p|Alcohol and drugs|Drinking alcohol in public places|Fined in streets and parks.
+UA|p|Smoking|Smoking in public places|Banned in public buildings, stops and playgrounds.
+UA|p|Alcohol and drugs|Possessing drugs|This is illegal.
+UA|p|Work|Working without a permit|Employers must get a work permit for you.
+UA|g|Public behaviour|Know your nearest shelter|Download the air-alert app.
+SY|m|Immigration and visa|Register with immigration|Foreigners must register and keep permits valid.
+SY|m|Public behaviour|Carry identification|Checkpoints are frequent.
+SY|m|Public behaviour|Dress modestly|Especially outside central Damascus.
+SY|m|Public behaviour|Obey checkpoint instructions|Follow security rules at all times.
+SY|p|Public behaviour|Photographing military or government sites|This is strictly forbidden.
+SY|p|Alcohol and drugs|Using or carrying drugs|Penalties are very severe.
+SY|p|Public behaviour|Criticising the authorities|This can lead to detention.
+SY|p|Money|Changing money unofficially|Use only authorised exchange offices.
+SY|p|Work|Working without a permit|Foreigners need official approval.
+SY|g|Public behaviour|Respect Ramadan|Avoid eating in public in daylight hours.

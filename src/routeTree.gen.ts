@@ -26,6 +26,7 @@ import { Route as AuthenticatedMainRestaurantsRouteImport } from './routes/_auth
 import { Route as AuthenticatedMainRoomsRouteImport } from './routes/_authenticated/_main/rooms'
 import { Route as AuthenticatedMainRulesRouteImport } from './routes/_authenticated/_main/rules'
 import { Route as AuthenticatedMainTranslatorRouteImport } from './routes/_authenticated/_main/translator'
+import { Route as AuthenticatedMainVisaRouteImport } from './routes/_authenticated/_main/visa'
 import { Route as AuthenticatedMainListingsIdRouteImport } from './routes/_authenticated/_main/listings.$id'
 import { Route as AuthenticatedMainProviderIndexRouteImport } from './routes/_authenticated/_main/provider.index'
 import { Route as AuthenticatedMainProviderIdRouteImport } from './routes/_authenticated/_main/provider.$id'
@@ -120,6 +121,11 @@ const AuthenticatedMainTranslatorRoute =
     path: '/translator',
     getParentRoute: () => AuthenticatedMainRoute,
   } as any)
+const AuthenticatedMainVisaRoute = AuthenticatedMainVisaRouteImport.update({
+  id: '/visa',
+  path: '/visa',
+  getParentRoute: () => AuthenticatedMainRoute,
+} as any)
 const AuthenticatedMainListingsIdRoute =
   AuthenticatedMainListingsIdRouteImport.update({
     id: '/listings/$id',
@@ -161,6 +167,7 @@ export interface FileRoutesByFullPath {
   '/rooms': typeof AuthenticatedMainRoomsRoute
   '/rules': typeof AuthenticatedMainRulesRoute
   '/translator': typeof AuthenticatedMainTranslatorRoute
+  '/visa': typeof AuthenticatedMainVisaRoute
   '/listings/$id': typeof AuthenticatedMainListingsIdRoute
   '/provider/$id': typeof AuthenticatedMainProviderIdRoute
   '/provider/new': typeof AuthenticatedMainProviderNewRoute
@@ -182,6 +189,7 @@ export interface FileRoutesByTo {
   '/rooms': typeof AuthenticatedMainRoomsRoute
   '/rules': typeof AuthenticatedMainRulesRoute
   '/translator': typeof AuthenticatedMainTranslatorRoute
+  '/visa': typeof AuthenticatedMainVisaRoute
   '/listings/$id': typeof AuthenticatedMainListingsIdRoute
   '/provider/$id': typeof AuthenticatedMainProviderIdRoute
   '/provider/new': typeof AuthenticatedMainProviderNewRoute
@@ -206,6 +214,7 @@ export interface FileRoutesById {
   '/_authenticated/_main/rooms': typeof AuthenticatedMainRoomsRoute
   '/_authenticated/_main/rules': typeof AuthenticatedMainRulesRoute
   '/_authenticated/_main/translator': typeof AuthenticatedMainTranslatorRoute
+  '/_authenticated/_main/visa': typeof AuthenticatedMainVisaRoute
   '/_authenticated/_main/listings/$id': typeof AuthenticatedMainListingsIdRoute
   '/_authenticated/_main/provider/$id': typeof AuthenticatedMainProviderIdRoute
   '/_authenticated/_main/provider/new': typeof AuthenticatedMainProviderNewRoute
@@ -229,6 +238,7 @@ export interface FileRouteTypes {
     | '/rooms'
     | '/rules'
     | '/translator'
+    | '/visa'
     | '/listings/$id'
     | '/provider/$id'
     | '/provider/new'
@@ -250,6 +260,7 @@ export interface FileRouteTypes {
     | '/rooms'
     | '/rules'
     | '/translator'
+    | '/visa'
     | '/listings/$id'
     | '/provider/$id'
     | '/provider/new'
@@ -273,6 +284,7 @@ export interface FileRouteTypes {
     | '/_authenticated/_main/rooms'
     | '/_authenticated/_main/rules'
     | '/_authenticated/_main/translator'
+    | '/_authenticated/_main/visa'
     | '/_authenticated/_main/listings/$id'
     | '/_authenticated/_main/provider/$id'
     | '/_authenticated/_main/provider/new'
@@ -407,6 +419,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof AuthenticatedMainTranslatorRouteImport
       parentRoute: typeof AuthenticatedMainRoute
     }
+    '/_authenticated/_main/visa': {
+      id: '/_authenticated/_main/visa'
+      path: '/visa'
+      fullPath: '/visa'
+      preLoaderRoute: typeof AuthenticatedMainVisaRouteImport
+      parentRoute: typeof AuthenticatedMainRoute
+    }
     '/_authenticated/_main/listings/$id': {
       id: '/_authenticated/_main/listings/$id'
       path: '/listings/$id'
@@ -450,6 +469,7 @@ interface AuthenticatedMainRouteChildren {
   AuthenticatedMainRoomsRoute: typeof AuthenticatedMainRoomsRoute
   AuthenticatedMainRulesRoute: typeof AuthenticatedMainRulesRoute
   AuthenticatedMainTranslatorRoute: typeof AuthenticatedMainTranslatorRoute
+  AuthenticatedMainVisaRoute: typeof AuthenticatedMainVisaRoute
   AuthenticatedMainListingsIdRoute: typeof AuthenticatedMainListingsIdRoute
   AuthenticatedMainProviderIdRoute: typeof AuthenticatedMainProviderIdRoute
   AuthenticatedMainProviderNewRoute: typeof AuthenticatedMainProviderNewRoute
@@ -468,6 +488,7 @@ const AuthenticatedMainRouteChildren: AuthenticatedMainRouteChildren = {
   AuthenticatedMainRoomsRoute: AuthenticatedMainRoomsRoute,
   AuthenticatedMainRulesRoute: AuthenticatedMainRulesRoute,
   AuthenticatedMainTranslatorRoute: AuthenticatedMainTranslatorRoute,
+  AuthenticatedMainVisaRoute: AuthenticatedMainVisaRoute,
   AuthenticatedMainListingsIdRoute: AuthenticatedMainListingsIdRoute,
   AuthenticatedMainProviderIdRoute: AuthenticatedMainProviderIdRoute,
   AuthenticatedMainProviderNewRoute: AuthenticatedMainProviderNewRoute,

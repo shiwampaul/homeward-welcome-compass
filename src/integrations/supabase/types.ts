@@ -824,6 +824,45 @@ export type Database = {
           },
         ]
       }
+      visa_records: {
+        Row: {
+          created_at: string
+          expiry_date: string
+          id: string
+          renew_by: string | null
+          updated_at: string
+          user_id: string
+          visa_type: string
+        }
+        ComputedFields: never
+        Insert: {
+          created_at?: string
+          expiry_date: string
+          id?: string
+          renew_by?: string | null
+          updated_at?: string
+          user_id: string
+          visa_type: string
+        }
+        Update: {
+          created_at?: string
+          expiry_date?: string
+          id?: string
+          renew_by?: string | null
+          updated_at?: string
+          user_id?: string
+          visa_type?: string
+        }
+        Relationships: [
+          {
+            foreignKeyName: "visa_records_user_id_fkey"
+            columns: ["user_id"]
+            isOneToOne: true
+            referencedRelation: "users"
+            referencedColumns: ["id"]
+          },
+        ]
+      }
     }
     Views: {
       [_ in never]: never

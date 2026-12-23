@@ -18,3 +18,9 @@ Done: welcome, sign-in (Google + email and password), profile, dashboard, clubs,
 - Google Maps place matching (FR-167–172): needs a Google Maps Platform key — user asked to be asked again at the end of this round
 - Existing data and users from the previous Homeward project (CSV exports)
 - Which account should be the admin
+
+## Added after the move
+- [x] Images on Translator, Currency and Learn tiles; sky blue background
+- [x] 10 rules and 5 benefits for every country (unverified summaries — need checking against official sources)
+- [x] Visa tracker (student or working visa, years / months / days left, renew-by date)
+- [x] Information page with Install app button (installable from the published site)

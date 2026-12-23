@@ -1,19 +1,12 @@
 import { Link } from "@tanstack/react-router";
-import { ArrowUpRight, BookOpen, Coins, Languages } from "lucide-react";
-import type { LucideIcon } from "lucide-react";
+import { ArrowUpRight } from "lucide-react";
 import type { Profile } from "@/lib/types";
 
-type PhotoTile = {
+type Tile = {
   title: string;
   detail: string;
-  to: "/clubs" | "/restaurants" | "/rooms";
+  to: "/clubs" | "/restaurants" | "/rooms" | "/translator" | "/currency" | "/learn" | "/visa";
   image: string;
-};
-type ToolTile = {
-  title: string;
-  detail: string;
-  to: "/translator" | "/currency" | "/learn";
-  Icon: LucideIcon;
 };
 
 export function ServiceGrid({
@@ -26,15 +19,14 @@ export function ServiceGrid({
   learnDetail: string;
 }) {
   const { home, destination } = profile;
-  const photos: PhotoTile[] = [
+  const tiles: Tile[] = [
     { title: `Find ${home.demonym} clubs`, detail: `Nights where ${home.name} gathers`, to: "/clubs", image: "/images/club-desi.jpg" },
     { title: `Find ${home.demonym} restaurants`, detail: "Food that tastes like home", to: "/restaurants", image: "/images/food-chaat.jpg" },
     { title: "Rooms & PGs", detail: `Near ${org}`, to: "/rooms", image: "/images/room-flatshare.jpg" },
-  ];
-  const tools: ToolTile[] = [
-    { title: "Translator", detail: `${home.language_name} ↔ ${destination.language_name}`, to: "/translator", Icon: Languages },
-    { title: "Currency", detail: `${home.currency_code} to ${destination.currency_code}`, to: "/currency", Icon: Coins },
-    { title: `Learn ${destination.language_name}`, detail: learnDetail, to: "/learn", Icon: BookOpen },
+    { title: "Translator", detail: `${home.language_name} ↔ ${destination.language_name}`, to: "/translator", image: "/images/service-translator.jpg" },
+    { title: "Currency", detail: `${home.currency_code} to ${destination.currency_code}`, to: "/currency", image: "/images/service-currency.jpg" },
+    { title: `Learn ${destination.language_name}`, detail: learnDetail, to: "/learn", image: "/images/service-learn.jpg" },
+    { title: "Visa tracker", detail: "Time left and when to renew", to: "/visa", image: "/images/service-visa.jpg" },
   ];
 
   return (
@@ -42,17 +34,17 @@ export function ServiceGrid({
       <h2 id="services-heading" className="text-xl font-semibold">
         What do you need today?
       </h2>
-      <ul className="grid grid-cols-2 gap-3 md:grid-cols-3">
-        {photos.map((tile) => (
+      <ul className="grid grid-cols-2 gap-3 md:grid-cols-3 lg:grid-cols-4">
+        {tiles.map((tile, i) => (
           <li key={tile.to}>
             <Link
               to={tile.to}
-              className="group relative flex h-40 flex-col justify-end overflow-hidden rounded-2xl bg-foreground p-4 text-background md:h-48"
+              className="group relative flex h-40 flex-col justify-end overflow-hidden rounded-2xl bg-foreground p-4 text-primary-foreground md:h-48"
             >
               <img
                 src={tile.image}
                 alt=""
-                loading="lazy"
+                loading={i < 4 ? "eager" : "lazy"}
                 className="absolute inset-0 size-full object-cover opacity-60 transition-transform duration-500 group-hover:scale-105"
               />
               <span className="absolute inset-0 bg-linear-to-t from-foreground/90 via-foreground/30 to-transparent" />
@@ -61,26 +53,7 @@ export function ServiceGrid({
                 <span className="font-display text-lg font-semibold leading-tight text-balance">
                   {tile.title}
                 </span>
-                <span className="text-sm text-background/80">{tile.detail}</span>
-              </span>
-            </Link>
-          </li>
-        ))}
-        {tools.map(({ Icon, ...tile }) => (
-          <li key={tile.to}>
-            <Link
-              to={tile.to}
-              className="flex h-40 flex-col justify-between rounded-2xl border bg-card p-4 transition-colors hover:bg-muted md:h-48"
-            >
-              <span className="flex items-start justify-between">
-                <span className="flex size-10 items-center justify-center rounded-xl bg-accent text-accent-foreground">
-                  <Icon className="size-5" aria-hidden="true" />
-                </span>
-                <ArrowUpRight className="size-5 text-primary" aria-hidden="true" />
-              </span>
-              <span className="flex flex-col gap-0.5">
-                <span className="font-display text-lg font-semibold leading-tight">{tile.title}</span>
-                <span className="text-sm text-muted-foreground">{tile.detail}</span>
+                <span className="text-sm text-primary-foreground/80">{tile.detail}</span>
               </span>
             </Link>
           </li>

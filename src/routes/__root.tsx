@@ -83,6 +83,8 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
       { name: "theme-color", content: "#1f5a6b" },
+      { name: "apple-mobile-web-app-title", content: "Homeward" },
+      { name: "mobile-web-app-capable", content: "yes" },
       { title: "Homeward — Find your people abroad" },
       {
         name: "description",
@@ -111,6 +113,14 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       },
       { rel: "icon", href: "/favicon.svg", type: "image/svg+xml" },
       { rel: "apple-touch-icon", href: "/apple-touch-icon.png" },
+      { rel: "manifest", href: "/manifest.webmanifest" },
+    ],
+    // Keeps the browser's install offer until the Install app button asks for it.
+    scripts: [
+      {
+        children:
+          "window.addEventListener('beforeinstallprompt',function(e){e.preventDefault();window.__homewardInstall=e;});",
+      },
     ],
   }),
   shellComponent: RootShell,

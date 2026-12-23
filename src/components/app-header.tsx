@@ -10,6 +10,7 @@ const NAV = [
   { to: "/translator", label: "Translator" },
   { to: "/currency", label: "Currency" },
   { to: "/learn", label: "Learn" },
+  { to: "/visa", label: "Visa" },
   { to: "/benefits", label: "My country" },
 ] as const;
 

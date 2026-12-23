@@ -1,3 +1,4 @@
+import { getVisa } from "./visa.functions";
 import { getRates } from "./tools.functions";
 import { getLearnOverview } from "./learn.functions";
 import { getCountryInfo } from "./country.functions";
@@ -101,4 +102,9 @@ export const reportsQuery = queryOptions({
 export const allCountryInfoQuery = queryOptions({
   queryKey: ["admin", "country-info"],
   queryFn: () => getAllCountryInfo(),
+});
+
+export const visaQuery = queryOptions({
+  queryKey: ["visa"],
+  queryFn: () => getVisa(),
 });

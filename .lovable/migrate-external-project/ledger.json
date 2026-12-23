@@ -21,7 +21,7 @@
       "source": "Previous project's Lovable Cloud database (no export attached); seed rows inside migrations",
       "outcome": "migrate",
       "status": "pending",
-      "next_action": "Starter countries and Germany info are in. User exports each table as CSV from the previous project's database"
+      "next_action": "Starter countries plus 10 rules and 5 benefits per country (written as unverified summaries, source files in .lovable/seed) are in. User exports each table as CSV from the previous project's database"
     },
     {
       "capability": "auth identities",

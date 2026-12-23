@@ -1,0 +1,220 @@
+DE|Low-cost public universities|Most public universities charge only a small semester contribution instead of tuition fees.
+DE|Statutory health insurance|Insured people get doctor visits and hospital care covered with small co-payments.
+DE|Paid holidays and sick pay|Employees get at least 20 days of paid leave and continued pay when ill.
+DE|EU Blue Card route|Skilled workers can qualify for a Blue Card and a faster path to permanent residence.
+DE|Deutschlandticket|One monthly ticket covers local and regional public transport across the country.
+GB|NHS healthcare|After paying the health surcharge with your visa, you can use the National Health Service.
+GB|Graduate Route|Graduates can apply to stay and work for two years after their degree, or three after a PhD.
+GB|Student discounts|Railcards and student cards cut the cost of travel, food and shopping.
+GB|Minimum wage and paid leave|Workers are protected by a legal minimum wage and 28 days of paid holiday.
+GB|Free museums|Many national museums and galleries are free to enter.
+US|Optional Practical Training|F-1 graduates can work for 12 months, and STEM graduates can extend by 24 months.
+US|On-campus work|F-1 students may work on campus up to 20 hours a week in term.
+US|Campus services|Universities offer health centres, career offices, libraries and gyms to enrolled students.
+US|Research and teaching assistantships|Many graduate students get tuition waivers and stipends for assistant roles.
+US|Tax treaty benefits|Students from some countries pay less tax under a treaty with the United States.
+CA|Post-Graduation Work Permit|Graduates of eligible schools can get an open work permit for up to three years.
+CA|Public healthcare|Many provinces cover international students and workers under provincial health plans.
+CA|Work while you study|Study permit holders can work off campus within the weekly limit, and full-time in scheduled breaks.
+CA|Path to permanent residence|Canadian study and work experience earns points under Express Entry.
+CA|Open work permit for spouses|Partners of many skilled workers and graduate students may apply for an open work permit.
+AU|Work while you study|Student visa holders can work part-time in term and without limit in holidays.
+AU|Temporary Graduate visa|Graduates can apply to stay and work after finishing their studies.
+AU|Minimum wage and superannuation|Workers get a legal minimum wage and employer pension contributions.
+AU|Student transport discounts|Several states give international students cheaper public transport.
+AU|Fair Work protection|The Fair Work Ombudsman helps all workers, whatever their visa, with pay problems.
+FR|Housing benefit|International students can apply for CAF housing aid to lower their rent.
+FR|Low public university fees|Public universities charge regulated fees that are far below private ones.
+FR|Health cover|Students register for free with French social security for healthcare refunds.
+FR|Cheap student meals|University restaurants serve full meals at a low fixed price.
+FR|Post-study permit|Graduates with a master's degree can apply for a permit to look for work or start a business.
+NL|Orientation year|Graduates can stay one year to look for work without a work permit.
+NL|30 percent ruling|Skilled workers recruited from abroad may receive part of their salary tax-free.
+NL|Healthcare allowance|People on lower incomes with Dutch insurance can apply for a monthly allowance.
+NL|Excellent cycling network|Safe cycle paths make a bicycle the cheapest way to get around.
+NL|Widespread English|Most services and many courses are available in English.
+IE|Third Level Graduate Programme|Graduates can stay to work for 12 months, or up to 24 months after a master's.
+IE|Work while you study|Students on Stamp 2 may work part-time in term and full-time in holidays.
+IE|Critical Skills permit|Skilled workers get a fast route to long-term residence and family reunion.
+IE|English-speaking EU country|Study and work in English with access to European employers.
+IE|Student Leap Card|Students get cheaper public transport and other discounts.
+ES|Low public tuition|Public universities charge regulated fees per credit.
+ES|Public healthcare|Workers paying social security are covered by the public health system.
+ES|Work while you study|Student permit holders may work part-time alongside their course.
+ES|Post-study residence|Graduates can apply for a permit to stay and look for work.
+ES|Youth transport discounts|Young people get reduced fares on trains and city transport.
+IT|Regional scholarships|Students with low family income can apply for scholarships, fee waivers and housing.
+IT|Income-based tuition|Public university fees are set according to family income.
+IT|National health service|Residents can register with the SSN for a family doctor and public care.
+IT|Work while you study|Students may work part-time up to 20 hours a week.
+IT|Post-study permit|Graduates can convert their permit to look for work or start a job.
+PT|Low tuition fees|Public university fees are among the lowest in Western Europe.
+PT|National health service|Legal residents can register at a local health centre.
+PT|Work while you study|Students can work after notifying the immigration authority.
+PT|Path to residence|Legal residents can apply for permanent residence after five years.
+PT|Youth discounts|Under-23 and student passes cut the cost of public transport.
+SE|Free PhD positions|Doctoral students are usually employed with a salary and pay no tuition.
+SE|Work with no hour limit|Students may work alongside their studies with no weekly cap.
+SE|Stay to seek work|Graduates can apply for a permit to look for work after their studies.
+SE|Healthcare at resident rates|People registered for a year or more pay the same low patient fees as residents.
+SE|Parental leave|Employees get generous paid parental leave.
+CH|High wages|Salaries are among the highest in the world.
+CH|Excellent public transport|Trains, trams and buses are frequent and reliable, with discount passes.
+CH|Quality healthcare|Basic insurance gives access to high-quality care, with subsidies for low incomes.
+CH|Stay to seek work|Graduates of Swiss universities can stay six months to look for a job.
+CH|Low public university fees|Public universities charge modest tuition compared with their quality.
+AT|Low public university fees|Fees at public universities are modest, even for non-EU students.
+AT|Student health insurance|Students can take low-cost self-insurance with the public health fund.
+AT|Red-White-Red Card|Graduates and skilled workers can get a combined residence and work permit.
+AT|Climate ticket|One yearly ticket covers almost all public transport in the country.
+AT|Paid holidays and extra salaries|Employees usually get five weeks of leave and 13th and 14th month pay.
+BE|Search year|Graduates can stay 12 months to look for work or start a business.
+BE|Student jobs with low tax|Student contracts have reduced social contributions within the yearly hour limit.
+BE|Health insurance refunds|Members of a health fund get most medical costs reimbursed.
+BE|Central location|Fast trains reach Paris, Amsterdam, London and Cologne.
+BE|Cheap youth rail tickets|Under-26 tickets make train travel inexpensive.
+PL|Low cost of living|Rent, food and transport cost less than in most EU countries.
+PL|Work while you study|Full-time students at Polish universities can work without a separate work permit.
+PL|Stay to seek work|Graduates can apply for a permit to look for a job.
+PL|Student transport discounts|Students under 26 get half-price public transport and rail tickets.
+PL|Public healthcare|Insured workers and students with coverage can use the National Health Fund.
+NZ|Post-study work visa|Graduates can apply to work for up to three years, depending on the qualification.
+NZ|Work while you study|Most student visa holders can work part-time in term and full-time in holidays.
+NZ|Accident cover|ACC helps pay for treatment after an accident for everyone in the country.
+NZ|Worker protections|All workers are entitled to the minimum wage and paid leave.
+NZ|Partner work rights|Partners of some students and workers can apply for a work visa.
+SG|World-class universities|Universities are highly ranked and well connected to employers.
+SG|Tuition Grant|International students can apply for subsidised fees in return for working in Singapore after graduating.
+SG|Safe and efficient city|Low crime and reliable public transport make daily life easy.
+SG|Stay to seek work|Graduates can apply for a Long-Term Visit Pass to look for a job.
+SG|Low personal tax|Income tax rates are low compared with most countries.
+AE|No personal income tax|Salaries are paid without income tax.
+AE|Golden Visa|Outstanding students, professionals and investors can get long-term residence.
+AE|End-of-service gratuity|Employees receive a payment based on their years of service when they leave.
+AE|Employer health insurance|Employers in Dubai and Abu Dhabi must provide health cover.
+AE|Student part-time work|Students can work part-time with a permit.
+JP|Part-time work|Students with permission can work up to 28 hours a week.
+JP|National Health Insurance|Members pay 30 percent of medical costs.
+JP|Scholarships|Government MEXT and JASSO scholarships support international students.
+JP|Job-hunting visa|Graduates can stay up to a year to look for work.
+JP|Student discounts|Student commuter passes and discounts cut transport costs.
+KR|Government scholarships|The Global Korea Scholarship covers tuition and living costs.
+KR|National Health Insurance|Enrolled residents pay reduced costs for medical care.
+KR|Part-time work|Students with permission can work part-time.
+KR|Job-seeker visa|Graduates can apply for a D-10 visa to look for work.
+KR|Fast and affordable transport|City transport and internet are fast and inexpensive.
+IN|Low cost of living|Housing, food and transport are affordable.
+IN|Courses in English|Most universities teach in English.
+IN|Government scholarships|ICCR and Study in India scholarships support international students.
+IN|Affordable healthcare|Private hospitals offer good care at low cost.
+IN|Easy digital payments|Phone payments are accepted almost everywhere.
+PK|Low cost of living|Daily expenses are low compared with most countries.
+PK|Scholarships|Government and university scholarships are open to some international students.
+PK|Courses in English|Higher education is largely taught in English.
+PK|Low tuition|Fees for medicine and engineering are comparatively low.
+PK|Online visa system|Visas and extensions can be applied for online.
+BD|Low cost of living|Rent and food are inexpensive.
+BD|Affordable medical degrees|Medical and dental courses attract many international students.
+BD|Courses in English|Many universities teach in English.
+BD|Scholarships|Some universities and regional programmes offer scholarships.
+BD|Affordable mobile data|Phone and internet plans are cheap.
+NP|Low cost of living|Daily expenses are low.
+NP|Affordable medical education|Medical colleges attract students from the region.
+NP|Regional fee discounts|Citizens of neighbouring countries often pay lower entry and trekking fees.
+NP|Visa extensions|Study and tourist visas can be extended inside the country.
+NP|Outdoor life|Mountains and national parks are close to every city.
+LK|Low cost of living|Rent and food are affordable.
+LK|Courses in English|Many degree programmes are taught in English.
+LK|Scholarships|Presidential and university scholarships are open to some foreign students.
+LK|Free public hospitals|Government hospitals provide care at no or low cost.
+LK|Low-cost travel|Trains and buses are very cheap.
+CN|Government scholarships|Chinese Government Scholarships cover tuition, housing and a stipend.
+CN|Low tuition and housing|University fees and dormitories are affordable.
+CN|High-speed rail|Fast trains link most major cities.
+CN|Internships with approval|Students can take part-time work or internships with permission.
+CN|Mobile payments|Phone payment apps work for nearly every purchase.
+VN|Low cost of living|Food, rent and transport are inexpensive.
+VN|Growing job market|Many roles are open in teaching, technology and manufacturing.
+VN|Residence card|Workers can get a temporary residence card for up to two years.
+VN|Affordable private healthcare|Private clinics in big cities are good and reasonably priced.
+VN|Scholarships|Some government agreements fund international students.
+PH|English widely spoken|English is an official language and used in teaching.
+PH|Low tuition|Medical and aviation courses are affordable.
+PH|Low cost of living|Daily costs are low.
+PH|Extendable visas|Visas can be extended inside the country.
+PH|Student discounts|Students get reduced fares on public transport.
+ID|Low cost of living|Rent and food are cheap.
+ID|Government scholarships|Darmasiswa and KNB scholarships support foreign students.
+ID|Public health insurance|Residents with a stay permit can join the BPJS scheme.
+ID|Growing digital economy|Many jobs are opening in technology and services.
+ID|Language and culture programmes|Short programmes teach Indonesian language and arts.
+TR|Government scholarships|Turkiye Scholarships cover tuition, housing and a stipend.
+TR|Low tuition and living costs|Costs are lower than in most of Europe.
+TR|Public health insurance|Students can join the general health insurance scheme.
+TR|Student transport discounts|Student cards give cheaper public transport and museum entry.
+TR|Work rights|Students can apply for permission to work during their studies.
+NG|Large job market|It is Africa's largest economy with roles in energy, finance and technology.
+NG|English is official|English is used in education and business.
+NG|Low public tuition|Fees at public universities are low.
+NG|Regional free movement|Citizens of West African states can enter without a visa.
+NG|Fintech services|Mobile banking and payment apps are widely used.
+GH|Stable and safe|The country is known for political stability.
+GH|English is official|English is used in education and business.
+GH|Regional free movement|Citizens of West African states can enter without a visa.
+GH|Public health insurance|Residents can join the National Health Insurance Scheme.
+GH|Affordable university fees|Tuition is affordable for regional students.
+KE|Regional business hub|Nairobi hosts many international organisations and companies.
+KE|English is official|English is used in education and business.
+KE|Mobile money|M-Pesa lets you pay almost anywhere by phone.
+KE|East African Community rights|Citizens of member states get easier work and residence.
+KE|Public health insurance|Residents can register for the national health scheme.
+ZA|Quality universities|Several universities rank among the best in Africa.
+ZA|Lower fees for the region|Students from southern African countries often pay local-level fees.
+ZA|Work while you study|Study visa holders can work part-time in term.
+ZA|Critical skills visa|Skilled graduates can apply for a work visa in shortage fields.
+ZA|English widely used|English is common in teaching and business.
+EG|Low cost of living|Daily expenses are low.
+EG|Al-Azhar scholarships|Scholarships are offered to many international students.
+EG|Affordable tuition|Medical and engineering fees are comparatively low.
+EG|Student discounts|Student cards cut prices at museums and historic sites.
+EG|Learn Arabic|It is a leading place to study Arabic.
+MA|Government scholarships|Scholarships are offered to students from many African countries.
+MA|Free or low public tuition|Public universities charge little or nothing.
+MA|Low cost of living|Daily expenses are low.
+MA|French and Arabic courses|Degrees are taught in French or Arabic.
+MA|Close to Europe|Short flights and ferries connect to Europe.
+BR|Free public universities|Federal and state universities charge no tuition.
+BR|Free public healthcare|The SUS health system is open to everyone, including foreigners.
+BR|Mercosur residence|Citizens of member states can get residence easily.
+BR|Half-price student tickets|Students pay half for cinema, theatre and events.
+BR|Work rights for residents|Legal residents can work under national labour protections.
+MX|Low public university fees|Public universities charge very low tuition.
+MX|Low cost of living|Daily expenses are low.
+MX|Public healthcare|Workers registered with social security are covered by the IMSS.
+MX|Path to permanent residence|Temporary residents can apply for permanent residence after four years.
+MX|Scholarships|Government scholarships are open to some foreign students.
+CO|Low cost of living|Daily expenses are low.
+CO|Health system access|Residents with a foreigner ID can join the public health system.
+CO|Flexible work visas|Migrant and visitor visas cover many kinds of work.
+CO|Scholarships|ICETEX offers scholarships to foreign postgraduate students.
+CO|Path to residence|Long-term visa holders can apply for a resident visa.
+AR|Free public universities|Public universities have traditionally charged no tuition to residents.
+AR|Public healthcare|Public hospitals treat residents at no charge.
+AR|Mercosur residence|Citizens of member states can get residence easily.
+AR|Path to citizenship|Residents can apply for citizenship after two years.
+AR|Low cost of living|Daily expenses are low for people with foreign income.
+IR|Low tuition fees|University fees are low.
+IR|Low cost of living|Daily expenses are low.
+IR|Scholarships|Government scholarships are offered to some international students.
+IR|Medical education|Medical universities accept foreign students.
+IR|Low-cost transport|Public transport and fuel are cheap.
+UA|Low tuition fees|University fees are low compared with the rest of Europe.
+UA|Low cost of living|Daily expenses are low.
+UA|Courses in English|Some universities teach medicine and engineering in English.
+UA|Online study options|Many universities offer distance learning.
+UA|Recognised degrees|Degrees follow the European Bologna system.
+SY|Low cost of living|Daily expenses are low.
+SY|Low public university fees|Public universities charge little.
+SY|Learn Arabic|Damascus is a traditional place to study Arabic.
+SY|Public hospitals|Public hospitals provide low-cost care.
+SY|Low-cost transport|Public transport is cheap.
