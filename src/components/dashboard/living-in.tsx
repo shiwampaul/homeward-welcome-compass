@@ -10,7 +10,7 @@ export function LivingIn({ country }: { country: Country }) {
       <div className="grid grid-cols-2 gap-3 lg:grid-cols-1">
         <Link
           to="/benefits"
-          className="flex min-h-28 flex-col justify-end rounded-2xl bg-primary p-4 text-primary-foreground transition-opacity hover:opacity-90"
+          className="flex min-h-28 flex-col justify-end panel-primary rounded-2xl bg-primary p-4 text-primary-foreground transition-opacity hover:opacity-90"
         >
           <span className="font-display text-lg font-semibold">Your benefits</span>
           <span className="text-sm text-primary-foreground/80">Extra features for you</span>

@@ -134,7 +134,7 @@ function LearnPage() {
   return (
     <>
       <BrowseHeader title={`Learn ${lang}`} subtitle={`Taught in ${overview.sourceLanguage}, for beginners`} />
-      <section className="flex flex-col gap-4 rounded-3xl bg-primary p-6 text-primary-foreground md:p-8" aria-label="Your plan">
+      <section className="flex flex-col gap-4 panel-primary rounded-3xl bg-primary p-6 text-primary-foreground md:p-8" aria-label="Your plan">
         <p className="font-mono text-sm uppercase tracking-widest text-accent">Your plan</p>
         <h2 className="text-2xl font-semibold md:text-3xl">30 days to basic {lang}</h2>
         <p className="text-primary-foreground/80">

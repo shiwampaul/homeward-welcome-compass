@@ -8,7 +8,7 @@ export function RouteCard({ profile, org }: { profile: Profile; org: string }) {
   return (
     <section
       aria-label="Your journey"
-      className="flex flex-col overflow-hidden rounded-3xl bg-primary text-primary-foreground md:flex-row"
+      className="flex flex-col panel-primary overflow-hidden rounded-3xl bg-primary text-primary-foreground md:flex-row"
     >
       <div className="flex flex-1 flex-col gap-6 p-6 md:p-8">
         <div className="flex flex-col gap-1">

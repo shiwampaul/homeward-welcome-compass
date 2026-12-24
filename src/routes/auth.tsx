@@ -1,5 +1,5 @@
 import { Link, createFileRoute, useNavigate } from "@tanstack/react-router";
-import { Eye, EyeOff } from "lucide-react";
+import { ArrowRight, Eye, EyeOff } from "lucide-react";
 import { useEffect, useState, type FormEvent, type ReactNode } from "react";
 import { toast } from "sonner";
 import { GoogleButton } from "@/components/google-button";
@@ -44,9 +44,9 @@ const COPY: Record<Mode, { title: string; lead: string; submit: string }> = {
 
 const tabClass = (active: boolean) =>
   cn(
-    "flex h-11 items-center justify-center rounded-xl text-sm transition-colors",
+    "flex h-11 items-center justify-center rounded-full text-sm transition-colors",
     active
-      ? "bg-background font-semibold text-foreground shadow-sm"
+      ? "bg-gradient-primary font-semibold text-primary-foreground shadow-sm"
       : "font-medium text-muted-foreground hover:text-foreground",
   );
 
@@ -215,7 +215,7 @@ function AuthPage() {
 
           {mode !== "forgot" && (
             <>
-              <nav aria-label="Sign in or sign up" className="grid grid-cols-2 gap-1 rounded-2xl bg-muted p-1">
+              <nav aria-label="Sign in or sign up" className="grid grid-cols-2 gap-1 rounded-full border bg-muted p-1">
                 <Link to="/auth" replace aria-current={mode === "signin" ? "page" : undefined} className={tabClass(mode === "signin")}>
                   Sign in
                 </Link>
@@ -298,8 +298,9 @@ function AuthPage() {
                 autoComplete="new-password"
               />
             )}
-            <Button type="submit" disabled={busy} className="h-13 rounded-2xl bg-gradient-primary text-base font-semibold hover:opacity-90">
+            <Button type="submit" disabled={busy} className="btn-brand h-13 text-base">
               {copy.submit}
+              <ArrowRight aria-hidden="true" />
             </Button>
             {notice !== null && (
               <p role="status" className="rounded-2xl border bg-card p-3 text-sm leading-relaxed">

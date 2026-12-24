@@ -169,7 +169,7 @@ function TranslatorPage() {
           </div>
         </form>
 
-        <div className="flex flex-col gap-3 rounded-2xl bg-primary p-4 text-primary-foreground">
+        <div className="flex flex-col gap-3 panel-primary rounded-2xl bg-primary p-4 text-primary-foreground">
           <p className="min-h-36 flex-1 text-lg leading-relaxed whitespace-pre-wrap" aria-live="polite">
             {output || <span className="text-primary-foreground/60">The translation appears here.</span>}
           </p>

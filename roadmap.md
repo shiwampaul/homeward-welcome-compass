@@ -24,3 +24,6 @@ Done: welcome, sign-in (Google + email and password), profile, dashboard, clubs,
 - [x] 10 rules and 5 benefits for every country (unverified summaries — need checking against official sources)
 - [x] Visa tracker (student or working visa, years / months / days left, renew-by date)
 - [x] Information page with Install app button (installable from the published site)
+- [x] Sign-in page matching the owner's dark screenshot; light/dark switch (dark first)
+- [x] Smaller service cards on the home screen
+- [x] New background colour with a globe watermark, compass icon, restyled Sign in / Sign up / Create account buttons

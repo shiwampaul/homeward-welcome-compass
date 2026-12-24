@@ -1,4 +1,5 @@
 import { Link, createFileRoute, useNavigate } from "@tanstack/react-router";
+import { ArrowRight } from "lucide-react";
 import { useEffect } from "react";
 import { InstallButton } from "@/components/install-button";
 import { Logo } from "@/components/logo";
@@ -42,8 +43,9 @@ export const Route = createFileRoute("/")({
   component: WelcomePage,
 });
 
-const primaryLink =
-  "inline-flex h-12 items-center justify-center rounded-lg bg-accent px-6 text-base font-medium text-accent-foreground transition-colors hover:bg-accent/90";
+const primaryLink = "btn-brand inline-flex h-12 items-center justify-center gap-2 px-7 text-base";
+const outlineLink =
+  "inline-flex h-12 items-center justify-center rounded-full border border-primary-foreground/40 px-7 text-base font-medium text-primary-foreground transition-colors hover:bg-primary-foreground/10";
 
 function WelcomePage() {
   const navigate = useNavigate();
@@ -68,7 +70,7 @@ function WelcomePage() {
             <ThemeToggle />
             <Link
               to="/auth"
-              className="inline-flex h-10 items-center rounded-lg px-3 text-sm font-medium text-foreground transition-colors hover:bg-card"
+              className="inline-flex h-10 items-center rounded-full border border-primary/50 px-4 text-sm font-semibold text-foreground transition-colors hover:bg-primary hover:text-primary-foreground"
             >
               Sign in
             </Link>
@@ -77,7 +79,7 @@ function WelcomePage() {
       </header>
 
       <main className="flex flex-col">
-        <section className="bg-primary text-primary-foreground">
+        <section className="panel-primary bg-primary text-primary-foreground">
           <div className="mx-auto grid w-full max-w-6xl gap-10 px-5 py-12 md:py-20 lg:grid-cols-2 lg:items-center">
             <div className="flex flex-col gap-6">
               <p className="font-mono text-sm uppercase tracking-widest text-accent">
@@ -93,6 +95,10 @@ function WelcomePage() {
               <div className="flex flex-wrap gap-3">
                 <Link to="/auth" className={primaryLink}>
                   Sign in
+                  <ArrowRight className="size-4" aria-hidden="true" />
+                </Link>
+                <Link to="/auth" search={{ mode: "signup" }} className={outlineLink}>
+                  Sign up
                 </Link>
               </div>
               <p className="text-sm text-primary-foreground/70">
@@ -184,7 +190,7 @@ function WelcomePage() {
           </ul>
         </section>
 
-        <section className="bg-primary text-primary-foreground">
+        <section className="panel-primary bg-primary text-primary-foreground">
           <div className="mx-auto flex w-full max-w-6xl flex-col items-start gap-5 px-5 py-14">
             <h2 className="text-3xl font-semibold text-balance">Keep Homeward on your phone</h2>
             <p className="max-w-xl text-lg leading-relaxed text-primary-foreground/80">

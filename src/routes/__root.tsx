@@ -12,6 +12,7 @@ import { useEffect, type ReactNode } from "react";
 
 import appCss from "../styles.css?url";
 import { Toaster } from "@/components/ui/sonner";
+import { Watermark } from "@/components/watermark";
 import { supabase } from "@/integrations/supabase/client";
 import { reportLovableError } from "../lib/lovable-error-reporting";
 
@@ -82,7 +83,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { name: "theme-color", content: "#1f5a6b" },
+      { name: "theme-color", content: "#4b3fb0" },
       { name: "apple-mobile-web-app-title", content: "Homeward" },
       { name: "mobile-web-app-capable", content: "yes" },
       { title: "Homeward — Find your people abroad" },
@@ -165,6 +166,7 @@ function RootComponent() {
   return (
     <QueryClientProvider client={queryClient}>
       {/* Required: nested routes render here. Removing <Outlet /> breaks all child routes. */}
+      <Watermark />
       <Outlet />
       <Toaster position="top-center" />
     </QueryClientProvider>
