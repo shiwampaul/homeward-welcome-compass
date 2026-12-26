@@ -132,7 +132,7 @@ function detailFor(v: ListingInput) {
   }
 }
 
-/** Creates a place (it starts as pending review) or updates one the caller owns. */
+/** Creates a place (it is live straight away) or updates one the caller owns. */
 export async function saveListing(
   db: Db,
   authUserId: string,

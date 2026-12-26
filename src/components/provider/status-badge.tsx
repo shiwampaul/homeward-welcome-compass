@@ -3,7 +3,7 @@ import { cn } from "@/lib/utils";
 
 const LABEL: Record<VerificationStatus, string> = {
   pending: "Pending review",
-  approved: "Approved",
+  approved: "Live",
   rejected: "Rejected",
   suspended: "Suspended",
 };

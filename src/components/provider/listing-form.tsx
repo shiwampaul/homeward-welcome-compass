@@ -171,7 +171,7 @@ export function ListingForm({
       }
       await queryClient.invalidateQueries({ queryKey: ["my-listings"] });
       await queryClient.invalidateQueries({ queryKey: ["listings"] });
-      toast.success(initial ? "Listing saved" : "Listing sent for review");
+      toast.success(initial ? "Listing saved" : "Listing posted — others can see it now");
       onSaved(res.id);
     },
     onError: () => toast.error("We could not save your listing. Please try again."),
@@ -569,12 +569,12 @@ export function ListingForm({
       <div className="flex flex-col gap-2">
         <Button type="submit" size="lg" className="h-12 text-base" disabled={mutation.isPending || uploading}>
           {mutation.isPending && <Loader2 className="size-4 animate-spin" aria-hidden="true" />}
-          {initial ? "Save changes" : "Submit for review"}
+          {initial ? "Save changes" : "Post listing"}
         </Button>
         <p className="text-sm text-muted-foreground">
           {initial
-            ? "Changing the name, address or position sends the listing back for review."
-            : "Your listing appears in search only after an administrator approves it."}
+            ? "Your changes show to others as soon as you save."
+            : "Your listing shows to people moving to this country as soon as you post it."}
         </p>
       </div>
     </form>

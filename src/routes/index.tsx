@@ -19,7 +19,7 @@ const SERVICES = [
 
 const CHALLENGES = [
   { title: "Feeling alone in a new country", text: "Homeward shows clubs, restaurants and communities where people from your home country already meet." },
-  { title: "Finding a safe place to live", text: "Rooms, flatshares and PGs are sorted by distance from your university or workplace, and every listing is reviewed before it appears." },
+  { title: "Finding a safe place to live", text: "Rooms, flatshares and PGs are sorted by distance from your university or workplace, and anyone can report a listing that looks wrong." },
   { title: "The language barrier", text: "Translate by typing or speaking, hear the answer aloud, and follow a 30-day plan to learn the basics." },
   { title: "Confusing money", text: "Convert between your home and local currency in a moment and find exchange points near you." },
   { title: "Not knowing the local rules", text: "Read what you must do, what is not allowed and which benefits you can use in the country you live in." },
@@ -205,7 +205,7 @@ function WelcomePage() {
 
       <footer className="mx-auto flex w-full max-w-6xl flex-wrap items-center justify-between gap-3 px-5 py-8 text-sm text-muted-foreground">
         <Logo />
-        <p>Verified listings only. Your data stays yours.</p>
+        <p>Listings from people on the ground. Your data stays yours.</p>
       </footer>
     </>
   );

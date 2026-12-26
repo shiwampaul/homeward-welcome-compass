@@ -14,7 +14,7 @@ export function Recommendations({ items, homeDemonym }: { items: Item[]; homeDem
       </h2>
       {items.length === 0 ? (
         <p className="rounded-2xl border border-dashed p-6 text-muted-foreground">
-          No verified listings in your country yet. We&apos;re onboarding providers — check back
+          No listings in your country yet. We&apos;re onboarding providers — check back
           soon.
         </p>
       ) : (

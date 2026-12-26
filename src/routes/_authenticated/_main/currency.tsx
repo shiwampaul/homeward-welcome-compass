@@ -158,7 +158,7 @@ function CurrencyPage() {
         </div>
         {points.length === 0 ? (
           <p className="rounded-2xl border border-dashed p-6 text-muted-foreground">
-            No verified exchange points in {profile.destination.name} yet.
+            No exchange points in {profile.destination.name} yet.
           </p>
         ) : (
           <ul className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">

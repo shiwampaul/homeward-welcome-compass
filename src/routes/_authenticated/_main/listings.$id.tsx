@@ -21,8 +21,8 @@ export const Route = createFileRoute('/_authenticated/_main/listings/$id')({
   },
   head: ({ loaderData }) => ({
     meta: loaderData
-      ? pageMeta(`${loaderData.name} — Homeward`, `${loaderData.name} in ${loaderData.city}, verified on Homeward.`)
-      : [...pageMeta('Listing — Homeward', 'A verified place on Homeward.'), { name: 'robots', content: 'noindex' }],
+      ? pageMeta(`${loaderData.name} — Homeward`, `${loaderData.name} in ${loaderData.city} on Homeward.`)
+      : [...pageMeta('Listing — Homeward', 'A place on Homeward.'), { name: 'robots', content: 'noindex' }],
   }),
   component: ListingPage,
   errorComponent: RouteError,
@@ -121,7 +121,7 @@ function ListingPage() {
           <div className="flex flex-col gap-2">
             <span className="flex items-center gap-1.5 text-sm font-medium text-primary">
               <BadgeCheck className="size-4" aria-hidden="true" />
-              Verified {SERVICE_LABEL[listing.service_type].toLowerCase()}
+              {SERVICE_LABEL[listing.service_type]}
             </span>
             <h1 className="text-3xl font-semibold text-balance md:text-4xl">{listing.service_name}</h1>
             <p className="flex items-start gap-1.5 text-muted-foreground">

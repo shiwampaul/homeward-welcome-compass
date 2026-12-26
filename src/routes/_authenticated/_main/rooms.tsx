@@ -10,7 +10,7 @@ import { pageMeta } from "@/lib/seo";
 
 export const Route = createFileRoute("/_authenticated/_main/rooms")({
   loader: ({ context }) => context.queryClient.ensureQueryData(listingsQuery("room")),
-  head: () => ({ meta: pageMeta("Rooms & PGs — Homeward", "Verified rooms, flatshares and PGs near your university or workplace.") }),
+  head: () => ({ meta: pageMeta("Rooms & PGs — Homeward", "Rooms, flatshares and PGs near your university or workplace.") }),
   component: BrowsePage,
   errorComponent: RouteError,
   notFoundComponent: RouteNotFound,
@@ -23,7 +23,7 @@ function BrowsePage() {
     <>
       <BrowseHeader
         title={`Rooms near ${orgName(profile)}`}
-        subtitle={`Verified rooms, flatshares and PGs in ${profile.destination.name}, sorted by distance.`}
+        subtitle={`Rooms, flatshares and PGs in ${profile.destination.name}, sorted by distance.`}
       />
       <RoomsBrowser
         listings={listings}

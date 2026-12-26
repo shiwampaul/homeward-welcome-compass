@@ -36,6 +36,13 @@
       "when": 1798003754358,
       "tag": "0004_listing_photos_owner_read",
       "breakpoints": true
+    },
+    {
+      "idx": 5,
+      "version": "7",
+      "when": 1798288536571,
+      "tag": "0005_listings_live_on_post",
+      "breakpoints": true
     }
   ]
 }

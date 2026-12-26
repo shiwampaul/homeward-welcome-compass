@@ -10,7 +10,7 @@ import { pageMeta } from "@/lib/seo";
 
 export const Route = createFileRoute("/_authenticated/_main/clubs")({
   loader: ({ context }) => context.queryClient.ensureQueryData(listingsQuery("club")),
-  head: () => ({ meta: pageMeta("Clubs — Homeward", "Verified clubs where your home community goes.") }),
+  head: () => ({ meta: pageMeta("Clubs — Homeward", "Clubs where your home community goes.") }),
   component: BrowsePage,
   errorComponent: RouteError,
   notFoundComponent: RouteNotFound,
@@ -23,7 +23,7 @@ function BrowsePage() {
     <>
       <BrowseHeader
         title={`${profile.home.demonym} clubs in ${profile.destination.name}`}
-        subtitle={"Verified venues where your community actually goes."}
+        subtitle={"Venues where your community actually goes."}
       />
       <ClubsBrowser
         listings={listings}

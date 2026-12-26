@@ -23,7 +23,7 @@ function NewListingPage() {
   const navigate = useNavigate();
   return (
     <div className="mx-auto flex w-full max-w-3xl flex-col gap-8">
-      <BrowseHeader title="Add a listing" subtitle="Tell newcomers what you offer. We review every listing before it goes live." />
+      <BrowseHeader title="Add a listing" subtitle="Tell newcomers what you offer. Your listing goes live as soon as you post it." />
       <ListingForm
         countries={countries}
         defaultCountryId={profile.destination_country_id}
