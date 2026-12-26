@@ -1,4 +1,5 @@
 import { Link, createFileRoute, useNavigate } from "@tanstack/react-router";
+import { asset } from "@/lib/hosting";
 import { ArrowRight, Eye, EyeOff } from "lucide-react";
 import { useEffect, useState, type FormEvent, type ReactNode } from "react";
 import { toast } from "sonner";
@@ -183,7 +184,7 @@ function AuthPage() {
     <main className="grid min-h-svh lg:grid-cols-[minmax(0,5fr)_minmax(0,6fr)]">
       <section className="relative isolate flex h-44 flex-col justify-between overflow-hidden bg-scene p-5 text-scene-foreground sm:h-56 lg:h-auto lg:p-10">
         <img
-          src="/images/auth-scene.jpg"
+          src={asset("/images/auth-scene.jpg")}
           alt=""
           fetchPriority="high"
           width={900}

@@ -1,4 +1,5 @@
 import { useState, type FormEvent } from "react";
+import { asset } from "@/lib/hosting";
 import { useMutation, useQueryClient, useSuspenseQuery } from "@tanstack/react-query";
 import { createFileRoute } from "@tanstack/react-router";
 import { useServerFn } from "@tanstack/react-start";
@@ -126,7 +127,7 @@ function VisaPage() {
     <>
       <div className="relative flex min-h-44 flex-col justify-end overflow-hidden rounded-2xl bg-scene p-6 text-scene-foreground md:min-h-56">
         <img
-          src="/images/service-visa.jpg"
+          src={asset("/images/service-visa.jpg")}
           alt="An open passport with visa stamps"
           fetchPriority="high"
           className="absolute inset-0 size-full object-cover opacity-60"

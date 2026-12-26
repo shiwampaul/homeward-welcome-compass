@@ -9,10 +9,19 @@
 // You can pass additional config via defineConfig({ vite: { ... }, etc... }) if needed.
 import { defineConfig } from "@lovable.dev/vite-tanstack-config";
 
+// GitHub Pages build (set by .github/workflows/deploy-pages.yml): static files only, served
+// from a sub-folder. Pages cannot run server code, so the browser calls the server functions
+// of the published Lovable app instead (see src/lib/hosting.ts).
+const pagesBase = process.env["GITHUB_PAGES_BASE"];
+
 export default defineConfig({
   tanstackStart: {
     // Redirect TanStack Start's bundled server entry to src/server.ts (our SSR error wrapper).
     // nitro/vite builds from this
     server: { entry: "server" },
+    ...(pagesBase
+      ? { spa: { enabled: true }, router: { basepath: pagesBase.replace(/\/$/, "") } }
+      : {}),
   },
+  ...(pagesBase ? { vite: { base: pagesBase } } : {}),
 });

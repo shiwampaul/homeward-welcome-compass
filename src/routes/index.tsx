@@ -1,4 +1,5 @@
 import { Link, createFileRoute, useNavigate } from "@tanstack/react-router";
+import { asset } from "@/lib/hosting";
 import { ArrowRight } from "lucide-react";
 import { useEffect } from "react";
 import { InstallButton } from "@/components/install-button";
@@ -8,13 +9,13 @@ import { supabase } from "@/integrations/supabase/client";
 import { pageMeta } from "@/lib/seo";
 
 const SERVICES = [
-  { title: "Clubs", detail: "Nights and meet-ups where people from home gather.", image: "/images/club-desi.jpg" },
-  { title: "Restaurants", detail: "Food that tastes like home, with vegetarian and halal filters.", image: "/images/food-chaat.jpg" },
-  { title: "Rooms & PGs", detail: "Places to live near your university or workplace.", image: "/images/room-flatshare.jpg" },
-  { title: "Translator", detail: "Type or speak and get it in the local language.", image: "/images/service-translator.jpg" },
-  { title: "Currency", detail: "Convert money and find exchange points nearby.", image: "/images/service-currency.jpg" },
-  { title: "Language learning", detail: "A 30-day plan to basic conversation.", image: "/images/service-learn.jpg" },
-  { title: "Visa tracker", detail: "See how long your visa has left and when to renew.", image: "/images/service-visa.jpg" },
+  { title: "Clubs", detail: "Nights and meet-ups where people from home gather.", image: asset("/images/club-desi.jpg") },
+  { title: "Restaurants", detail: "Food that tastes like home, with vegetarian and halal filters.", image: asset("/images/food-chaat.jpg") },
+  { title: "Rooms & PGs", detail: "Places to live near your university or workplace.", image: asset("/images/room-flatshare.jpg") },
+  { title: "Translator", detail: "Type or speak and get it in the local language.", image: asset("/images/service-translator.jpg") },
+  { title: "Currency", detail: "Convert money and find exchange points nearby.", image: asset("/images/service-currency.jpg") },
+  { title: "Language learning", detail: "A 30-day plan to basic conversation.", image: asset("/images/service-learn.jpg") },
+  { title: "Visa tracker", detail: "See how long your visa has left and when to renew.", image: asset("/images/service-visa.jpg") },
 ];
 
 const CHALLENGES = [
@@ -107,7 +108,7 @@ function WelcomePage() {
               </p>
             </div>
             <div className="grid grid-cols-2 gap-3">
-              {["/images/club-desi.jpg", "/images/food-chaat.jpg", "/images/service-translator.jpg", "/images/service-visa.jpg"].map(
+              {[asset("/images/club-desi.jpg"), asset("/images/food-chaat.jpg"), asset("/images/service-translator.jpg"), asset("/images/service-visa.jpg")].map(
                 (src, i) => (
                   <img
                     key={src}
