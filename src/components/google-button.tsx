@@ -1,6 +1,7 @@
 import { useState } from "react";
 import { toast } from "sonner";
 import { lovable } from "@/integrations/lovable";
+import { pageUrl } from "@/lib/hosting";
 
 /** Google's own button look in its light and dark themes, with the four-colour G. */
 export function GoogleButton({ onSignedIn }: { onSignedIn: () => void }) {
@@ -13,7 +14,7 @@ export function GoogleButton({ onSignedIn }: { onSignedIn: () => void }) {
       onClick={() => {
         setBusy(true);
         void lovable.auth
-          .signInWithOAuth("google", { redirect_uri: `${window.location.origin}/auth` })
+          .signInWithOAuth("google", { redirect_uri: pageUrl("/auth") })
           .then((result) => {
             if (result.redirected) return;
             setBusy(false);

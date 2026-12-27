@@ -1,3 +1,4 @@
+import { asset } from "@/lib/hosting";
 import { Link } from "@tanstack/react-router";
 import { ArrowUpRight } from "lucide-react";
 import type { Profile } from "@/lib/types";
@@ -20,13 +21,13 @@ export function ServiceGrid({
 }) {
   const { home, destination } = profile;
   const tiles: Tile[] = [
-    { title: `Find ${home.demonym} clubs`, detail: `Nights where ${home.name} gathers`, to: "/clubs", image: "/images/club-desi.jpg" },
-    { title: `Find ${home.demonym} restaurants`, detail: "Food that tastes like home", to: "/restaurants", image: "/images/food-chaat.jpg" },
-    { title: "Rooms & PGs", detail: `Near ${org}`, to: "/rooms", image: "/images/room-flatshare.jpg" },
-    { title: "Translator", detail: `${home.language_name} ↔ ${destination.language_name}`, to: "/translator", image: "/images/service-translator.jpg" },
-    { title: "Currency", detail: `${home.currency_code} to ${destination.currency_code}`, to: "/currency", image: "/images/service-currency.jpg" },
-    { title: `Learn ${destination.language_name}`, detail: learnDetail, to: "/learn", image: "/images/service-learn.jpg" },
-    { title: "Visa tracker", detail: "Time left and when to renew", to: "/visa", image: "/images/service-visa.jpg" },
+    { title: `Find ${home.demonym} clubs`, detail: `Nights where ${home.name} gathers`, to: "/clubs", image: asset("/images/club-desi.jpg") },
+    { title: `Find ${home.demonym} restaurants`, detail: "Food that tastes like home", to: "/restaurants", image: asset("/images/food-chaat.jpg") },
+    { title: "Rooms & PGs", detail: `Near ${org}`, to: "/rooms", image: asset("/images/room-flatshare.jpg") },
+    { title: "Translator", detail: `${home.language_name} ↔ ${destination.language_name}`, to: "/translator", image: asset("/images/service-translator.jpg") },
+    { title: "Currency", detail: `${home.currency_code} to ${destination.currency_code}`, to: "/currency", image: asset("/images/service-currency.jpg") },
+    { title: `Learn ${destination.language_name}`, detail: learnDetail, to: "/learn", image: asset("/images/service-learn.jpg") },
+    { title: "Visa tracker", detail: "Time left and when to renew", to: "/visa", image: asset("/images/service-visa.jpg") },
   ];
 
   return (

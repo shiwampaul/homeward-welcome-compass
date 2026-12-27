@@ -1,5 +1,5 @@
 import { Link, createFileRoute, useNavigate } from "@tanstack/react-router";
-import { asset } from "@/lib/hosting";
+import { IS_STATIC_HOST, asset, pageUrl } from "@/lib/hosting";
 import { ArrowRight, Eye, EyeOff } from "lucide-react";
 import { useEffect, useState, type FormEvent, type ReactNode } from "react";
 import { toast } from "sonner";
@@ -155,7 +155,7 @@ function AuthPage() {
           email,
           password,
           options: {
-            emailRedirectTo: `${window.location.origin}/auth`,
+            emailRedirectTo: pageUrl("/auth"),
             data: { full_name: fullName.trim() },
           },
         });
@@ -167,7 +167,7 @@ function AuthPage() {
         else setNotice("Check your inbox: we sent you a link to confirm your email address.");
       } else {
         const { error } = await supabase.auth.resetPasswordForEmail(email, {
-          redirectTo: `${window.location.origin}/reset-password`,
+          redirectTo: pageUrl("/reset-password"),
         });
         if (error) {
           toast.error("We could not send the link. Please try again.");
@@ -230,16 +230,21 @@ function AuthPage() {
                   Sign up
                 </Link>
               </nav>
-              <GoogleButton
-                onSignedIn={() => {
-                  void navigate({ to: "/dashboard" });
-                }}
-              />
-              <div className="flex items-center gap-3 text-xs uppercase tracking-wider text-muted-foreground">
-                <span className="h-px flex-1 bg-border" />
-                or
-                <span className="h-px flex-1 bg-border" />
-              </div>
+              {/* Google sign-in runs through the Lovable-hosted site, so the static copy offers email only. */}
+              {!IS_STATIC_HOST && (
+                <>
+                  <GoogleButton
+                    onSignedIn={() => {
+                      void navigate({ to: "/dashboard" });
+                    }}
+                  />
+                  <div className="flex items-center gap-3 text-xs uppercase tracking-wider text-muted-foreground">
+                    <span className="h-px flex-1 bg-border" />
+                    or
+                    <span className="h-px flex-1 bg-border" />
+                  </div>
+                </>
+              )}
             </>
           )}
 

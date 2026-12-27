@@ -11,6 +11,7 @@ import {
 import { useEffect, type ReactNode } from "react";
 
 import appCss from "../styles.css?url";
+import { asset } from "@/lib/hosting";
 import { Toaster } from "@/components/ui/sonner";
 import { Watermark } from "@/components/watermark";
 import { supabase } from "@/integrations/supabase/client";
@@ -65,7 +66,7 @@ function ErrorComponent({ error, reset }: ErrorComponentProps) {
             Try again
           </button>
           <a
-            href="/"
+            href={asset("/")}
             className="inline-flex items-center justify-center rounded-md border border-input bg-background px-4 py-2 text-sm font-medium text-foreground transition-colors hover:bg-accent"
           >
             Go home
@@ -112,9 +113,9 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
         rel: "stylesheet",
         href: appCss,
       },
-      { rel: "icon", href: "/favicon.svg", type: "image/svg+xml" },
-      { rel: "apple-touch-icon", href: "/apple-touch-icon.png" },
-      { rel: "manifest", href: "/manifest.webmanifest" },
+      { rel: "icon", href: asset("/favicon.svg"), type: "image/svg+xml" },
+      { rel: "apple-touch-icon", href: asset("/apple-touch-icon.png") },
+      { rel: "manifest", href: asset("/manifest.webmanifest") },
     ],
     // Keeps the browser's install offer until the Install app button asks for it.
     scripts: [

@@ -1,3 +1,4 @@
+import { asset } from '@/lib/hosting'
 import type { Listing, RoomDetails, ServiceType } from '@/lib/types'
 
 export const SERVICE_LABEL: Record<ServiceType, string> = {
@@ -15,10 +16,10 @@ export const ROOM_TYPE_LABEL: Record<RoomDetails['room_type'], string> = {
 }
 
 const FALLBACK: Record<ServiceType, string> = {
-  club: '/images/club-desi.jpg',
-  restaurant: '/images/food-chaat.jpg',
-  room: '/images/room-flatshare.jpg',
-  currency_exchange: '/images/exchange.svg',
+  club: asset('/images/club-desi.jpg'),
+  restaurant: asset('/images/food-chaat.jpg'),
+  room: asset('/images/room-flatshare.jpg'),
+  currency_exchange: asset('/images/exchange.svg'),
 }
 
 export function listingPhoto(listing: Listing) {
